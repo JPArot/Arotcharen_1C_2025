@@ -1,0 +1,597 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Examen de Practica para final: Referencia del archivo D:/JP/programable/Arotcharen_1C_2025/firmware/projects/examenpractica/main/examenpractica.c</title>
+<link rel="icon" href="icon.ico" type="image/x-icon" />
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="fiuner.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">Examen de Practica para final<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Realizo un examen viejo de la cursada</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('examenpractica_8c.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referencia del archivo examenpractica.c</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;stdio.h&gt;</code><br />
+<code>#include &lt;stdint.h&gt;</code><br />
+<code>#include &lt;stdbool.h&gt;</code><br />
+<code>#include &quot;freertos/FreeRTOS.h&quot;</code><br />
+<code>#include &quot;freertos/task.h&quot;</code><br />
+<code>#include &quot;<a class="el" href="led_8h_source.html">led.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="switch_8h_source.html">switch.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="gpio__mcu_8h_source.html">gpio_mcu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="timer__mcu_8h_source.html">timer_mcu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="uart__mcu_8h_source.html">uart_mcu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="analog__io__mcu_8h_source.html">analog_io_mcu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="dht11_8h_source.html">dht11.h</a>&quot;</code><br />
+</div>
+<p><a href="examenpractica_8c_source.html">Ir al código fuente de este archivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
+defines</h2></td></tr>
+<tr class="memitem:a48123e32f613ac8ac66a2bf770dca8d3" id="r_a48123e32f613ac8ac66a2bf770dca8d3"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a48123e32f613ac8ac66a2bf770dca8d3">PERIODO_DHT11</a>&#160;&#160;&#160;1000000</td></tr>
+<tr class="memitem:a462b1597d9d5a6bf3623e55d59f5b288" id="r_a462b1597d9d5a6bf3623e55d59f5b288"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a462b1597d9d5a6bf3623e55d59f5b288">PERIODO_RADIACION</a>&#160;&#160;&#160;5000000</td></tr>
+<tr class="memitem:aac489b770b75b207cf73d61dd27f0d24" id="r_aac489b770b75b207cf73d61dd27f0d24"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aac489b770b75b207cf73d61dd27f0d24">GPIO_DHT11</a>&#160;&#160;&#160;<a class="el" href="group___g_i_o_p.html#ggaf65604147d0244c9b13cfdc865ad5393a081be372da926e3ca6f612b267854e95">GPIO_20</a></td></tr>
+<tr class="memitem:a08ddc3c856242b863483a74154211919" id="r_a08ddc3c856242b863483a74154211919"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a08ddc3c856242b863483a74154211919">HUMEDAD_UMBRAL</a>&#160;&#160;&#160;85</td></tr>
+<tr class="memitem:ad7d20c7d1ec1729bf6892ddabbac3ab0" id="r_ad7d20c7d1ec1729bf6892ddabbac3ab0"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ad7d20c7d1ec1729bf6892ddabbac3ab0">TEMP_MIN</a>&#160;&#160;&#160;0</td></tr>
+<tr class="memitem:a9acb14595bfb9523655370c1bb477506" id="r_a9acb14595bfb9523655370c1bb477506"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a9acb14595bfb9523655370c1bb477506">TEMP_MAX</a>&#160;&#160;&#160;2</td></tr>
+<tr class="memitem:a5c3b7a26aeb3f6b60fb16f3ff9729583" id="r_a5c3b7a26aeb3f6b60fb16f3ff9729583"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a5c3b7a26aeb3f6b60fb16f3ff9729583">RADIACION_UMBRAL</a>&#160;&#160;&#160;40</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:a1077f2250598707b058c4077db104b73" id="r_a1077f2250598707b058c4077db104b73"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1077f2250598707b058c4077db104b73">Encendido</a> ()</td></tr>
+<tr class="memdesc:a1077f2250598707b058c4077db104b73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Se llama al apretar la tecla 1. Enciende el dispositivo.  <br /></td></tr>
+<tr class="memitem:af53dba556c3c1dda49f4aed4dec03c73" id="r_af53dba556c3c1dda49f4aed4dec03c73"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af53dba556c3c1dda49f4aed4dec03c73">Apagado</a> ()</td></tr>
+<tr class="memdesc:af53dba556c3c1dda49f4aed4dec03c73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Se llama al apretar la tecla 2. Apaga el dispositivo.  <br /></td></tr>
+<tr class="memitem:a20fad54613c0141ff07a386ea70bea27" id="r_a20fad54613c0141ff07a386ea70bea27"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a20fad54613c0141ff07a386ea70bea27">FuncTimerDHT11</a> (void *param)</td></tr>
+<tr class="memdesc:a20fad54613c0141ff07a386ea70bea27"><td class="mdescLeft">&#160;</td><td class="mdescRight">Función del timer A (cada 1 s). Notifica a la tarea del DHT11.  <br /></td></tr>
+<tr class="memitem:a5f294862055ba573865f31312bc09782" id="r_a5f294862055ba573865f31312bc09782"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a5f294862055ba573865f31312bc09782">FuncTimerRadiacion</a> (void *param)</td></tr>
+<tr class="memdesc:a5f294862055ba573865f31312bc09782"><td class="mdescLeft">&#160;</td><td class="mdescRight">Función del timer B (cada 5 s). Notifica a la tarea de radiación.  <br /></td></tr>
+<tr class="memitem:aaf82348ec665b7376d4d816864513e50" id="r_aaf82348ec665b7376d4d816864513e50"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aaf82348ec665b7376d4d816864513e50">ActualizarLeds</a> ()</td></tr>
+<tr class="memdesc:aaf82348ec665b7376d4d816864513e50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enciende el LED rojo si hay riesgo de nevada, el amarillo si hay radiación elevada y el verde si no hay ningún riesgo.  <br /></td></tr>
+<tr class="memitem:aead883590ed5844f3460f11216bd0a61" id="r_aead883590ed5844f3460f11216bd0a61"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aead883590ed5844f3460f11216bd0a61">MedirDHT11_task</a> (void *pvParameter)</td></tr>
+<tr class="memdesc:aead883590ed5844f3460f11216bd0a61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea que mide temperatura y humedad, evalúa el riesgo de nevada, envía el mensaje por UART y actualiza los <a class="el" href="group___l_e_d.html#gab6831a7d06c0a2bc69f9b024f6445a80" title="LED driver for the ESP-EDU Board.">LEDs</a>. Si el dispositivo está apagado, apaga los <a class="el" href="group___l_e_d.html#gab6831a7d06c0a2bc69f9b024f6445a80" title="LED driver for the ESP-EDU Board.">LEDs</a>.  <br /></td></tr>
+<tr class="memitem:a49db5f49f0e5e858a8262948fecf93ad" id="r_a49db5f49f0e5e858a8262948fecf93ad"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a49db5f49f0e5e858a8262948fecf93ad">MedirRadiacion_task</a> (void *pvParameter)</td></tr>
+<tr class="memdesc:a49db5f49f0e5e858a8262948fecf93ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea que mide la radiación, la convierte a mR/h, evalúa si es elevada y envía el mensaje por UART.  <br /></td></tr>
+<tr class="memitem:a630544a7f0a2cc40d8a7fefab7e2fe70" id="r_a630544a7f0a2cc40d8a7fefab7e2fe70"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a630544a7f0a2cc40d8a7fefab7e2fe70">app_main</a> (void)</td></tr>
+<tr class="memdesc:a630544a7f0a2cc40d8a7fefab7e2fe70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Función principal: configura e inicializa los periféricos, crea las tareas y arranca los timers.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:a31cf15f22d4357e337dfef151b74cac4" id="r_a31cf15f22d4357e337dfef151b74cac4"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a31cf15f22d4357e337dfef151b74cac4">On</a> = false</td></tr>
+<tr class="memdesc:a31cf15f22d4357e337dfef151b74cac4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Indica si el dispositivo está encendido (tecla 1) o apagado (tecla 2).  <br /></td></tr>
+<tr class="memitem:afb69c54799a02a890d68eb92db44b401" id="r_afb69c54799a02a890d68eb92db44b401"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#afb69c54799a02a890d68eb92db44b401">riesgo_nevada</a> = false</td></tr>
+<tr class="memdesc:afb69c54799a02a890d68eb92db44b401"><td class="mdescLeft">&#160;</td><td class="mdescRight">Vale true si hay riesgo de nevada.  <br /></td></tr>
+<tr class="memitem:af95e6b10b0d93fbfee68fa117e5c3e78" id="r_af95e6b10b0d93fbfee68fa117e5c3e78"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#af95e6b10b0d93fbfee68fa117e5c3e78">riesgo_radiacion</a> = false</td></tr>
+<tr class="memdesc:af95e6b10b0d93fbfee68fa117e5c3e78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Vale true si la radiación es elevada.  <br /></td></tr>
+<tr class="memitem:a9b6e86174019a9701598fb0b36ad66d0" id="r_a9b6e86174019a9701598fb0b36ad66d0"><td class="memItemLeft">TaskHandle_t&#160;</td><td class="memItemRight"><a class="el" href="#a9b6e86174019a9701598fb0b36ad66d0">MedirDHT11_task_handle</a> = NULL</td></tr>
+<tr class="memdesc:a9b6e86174019a9701598fb0b36ad66d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handle de la tarea que mide temperatura y humedad.  <br /></td></tr>
+<tr class="memitem:a2e002e892844578953985eaee27c7837" id="r_a2e002e892844578953985eaee27c7837"><td class="memItemLeft">TaskHandle_t&#160;</td><td class="memItemRight"><a class="el" href="#a2e002e892844578953985eaee27c7837">MedirRadiacion_task_handle</a> = NULL</td></tr>
+<tr class="memdesc:a2e002e892844578953985eaee27c7837"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handle de la tarea que mide la radiación.  <br /></td></tr>
+</table>
+<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Documentación de «define»</h2>
+<a id="aac489b770b75b207cf73d61dd27f0d24" name="aac489b770b75b207cf73d61dd27f0d24"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aac489b770b75b207cf73d61dd27f0d24">&#9670;&#160;</a></span>GPIO_DHT11</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define GPIO_DHT11&#160;&#160;&#160;<a class="el" href="group___g_i_o_p.html#ggaf65604147d0244c9b13cfdc865ad5393a081be372da926e3ca6f612b267854e95">GPIO_20</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00060">60</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00236">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="a08ddc3c856242b863483a74154211919" name="a08ddc3c856242b863483a74154211919"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08ddc3c856242b863483a74154211919">&#9670;&#160;</a></span>HUMEDAD_UMBRAL</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define HUMEDAD_UMBRAL&#160;&#160;&#160;85</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00061">61</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00159">MedirDHT11_task()</a>.</p>
+
+</div>
+</div>
+<a id="a48123e32f613ac8ac66a2bf770dca8d3" name="a48123e32f613ac8ac66a2bf770dca8d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48123e32f613ac8ac66a2bf770dca8d3">&#9670;&#160;</a></span>PERIODO_DHT11</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PERIODO_DHT11&#160;&#160;&#160;1000000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00058">58</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00236">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="a462b1597d9d5a6bf3623e55d59f5b288" name="a462b1597d9d5a6bf3623e55d59f5b288"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a462b1597d9d5a6bf3623e55d59f5b288">&#9670;&#160;</a></span>PERIODO_RADIACION</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PERIODO_RADIACION&#160;&#160;&#160;5000000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00059">59</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00236">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="a5c3b7a26aeb3f6b60fb16f3ff9729583" name="a5c3b7a26aeb3f6b60fb16f3ff9729583"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c3b7a26aeb3f6b60fb16f3ff9729583">&#9670;&#160;</a></span>RADIACION_UMBRAL</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define RADIACION_UMBRAL&#160;&#160;&#160;40</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00064">64</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00199">MedirRadiacion_task()</a>.</p>
+
+</div>
+</div>
+<a id="a9acb14595bfb9523655370c1bb477506" name="a9acb14595bfb9523655370c1bb477506"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9acb14595bfb9523655370c1bb477506">&#9670;&#160;</a></span>TEMP_MAX</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define TEMP_MAX&#160;&#160;&#160;2</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00063">63</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00159">MedirDHT11_task()</a>.</p>
+
+</div>
+</div>
+<a id="ad7d20c7d1ec1729bf6892ddabbac3ab0" name="ad7d20c7d1ec1729bf6892ddabbac3ab0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad7d20c7d1ec1729bf6892ddabbac3ab0">&#9670;&#160;</a></span>TEMP_MIN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define TEMP_MIN&#160;&#160;&#160;0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00062">62</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00159">MedirDHT11_task()</a>.</p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
+<a id="aaf82348ec665b7376d4d816864513e50" name="aaf82348ec665b7376d4d816864513e50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf82348ec665b7376d4d816864513e50">&#9670;&#160;</a></span>ActualizarLeds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ActualizarLeds </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Enciende el LED rojo si hay riesgo de nevada, el amarillo si hay radiación elevada y el verde si no hay ningún riesgo. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00135">135</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenpractica_8c_source.html#l00135">ActualizarLeds()</a>, <a class="el" href="led_8h_source.html#l00034">LED_1</a>, <a class="el" href="led_8h_source.html#l00033">LED_2</a>, <a class="el" href="led_8h_source.html#l00032">LED_3</a>, <a class="el" href="led_8c_source.html#l00065">LedOff()</a>, <a class="el" href="led_8c_source.html#l00046">LedOn()</a>, <a class="el" href="examenpractica_8c_source.html#l00075">riesgo_nevada</a> y <a class="el" href="examenpractica_8c_source.html#l00080">riesgo_radiacion</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00135">ActualizarLeds()</a>, <a class="el" href="examenpractica_8c_source.html#l00159">MedirDHT11_task()</a> y <a class="el" href="examenpractica_8c_source.html#l00199">MedirRadiacion_task()</a>.</p>
+
+</div>
+</div>
+<a id="af53dba556c3c1dda49f4aed4dec03c73" name="af53dba556c3c1dda49f4aed4dec03c73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af53dba556c3c1dda49f4aed4dec03c73">&#9670;&#160;</a></span>Apagado()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Apagado </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Se llama al apretar la tecla 2. Apaga el dispositivo. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00107">107</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenpractica_8c_source.html#l00107">Apagado()</a> y <a class="el" href="examenpractica_8c_source.html#l00070">On</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00107">Apagado()</a> y <a class="el" href="examenpractica_8c_source.html#l00236">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="a630544a7f0a2cc40d8a7fefab7e2fe70" name="a630544a7f0a2cc40d8a7fefab7e2fe70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a630544a7f0a2cc40d8a7fefab7e2fe70">&#9670;&#160;</a></span>app_main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void app_main </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Función principal: configura e inicializa los periféricos, crea las tareas y arranca los timers. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00236">236</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="analog__io__mcu_8h_source.html#l00038">ADC_SINGLE</a>, <a class="el" href="analog__io__mcu_8c_source.html#l00045">AnalogInputInit()</a>, <a class="el" href="examenpractica_8c_source.html#l00107">Apagado()</a>, <a class="el" href="examenpractica_8c_source.html#l00236">app_main()</a>, <a class="el" href="analog__io__mcu_8h_source.html#l00032">CH1</a>, <a class="el" href="dht11_8c_source.html#l00227">dht11Init()</a>, <a class="el" href="examenpractica_8c_source.html#l00098">Encendido()</a>, <a class="el" href="examenpractica_8c_source.html#l00116">FuncTimerDHT11()</a>, <a class="el" href="examenpractica_8c_source.html#l00125">FuncTimerRadiacion()</a>, <a class="el" href="examenpractica_8c_source.html#l00060">GPIO_DHT11</a>, <a class="el" href="led_8c_source.html#l00031">LedsInit()</a>, <a class="el" href="examenpractica_8c_source.html#l00159">MedirDHT11_task()</a>, <a class="el" href="examenpractica_8c_source.html#l00085">MedirDHT11_task_handle</a>, <a class="el" href="examenpractica_8c_source.html#l00199">MedirRadiacion_task()</a>, <a class="el" href="examenpractica_8c_source.html#l00090">MedirRadiacion_task_handle</a>, <a class="el" href="examenpractica_8c_source.html#l00058">PERIODO_DHT11</a>, <a class="el" href="examenpractica_8c_source.html#l00059">PERIODO_RADIACION</a>, <a class="el" href="switch_8h_source.html#l00032">SWITCH_1</a>, <a class="el" href="switch_8h_source.html#l00033">SWITCH_2</a>, <a class="el" href="switch_8c_source.html#l00047">SwitchActivInt()</a>, <a class="el" href="switch_8c_source.html#l00029">SwitchesInit()</a>, <a class="el" href="timer__mcu_8h_source.html#l00040">timer_config_t::timer</a>, <a class="el" href="timer__mcu_8h_source.html#l00032">TIMER_A</a>, <a class="el" href="timer__mcu_8h_source.html#l00033">TIMER_B</a>, <a class="el" href="timer__mcu_8c_source.html#l00067">TimerInit()</a>, <a class="el" href="timer__mcu_8c_source.html#l00116">TimerStart()</a>, <a class="el" href="uart__mcu_8h_source.html#l00032">UART_PC</a> y <a class="el" href="uart__mcu_8c_source.html#l00107">UartInit()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00236">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="a1077f2250598707b058c4077db104b73" name="a1077f2250598707b058c4077db104b73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1077f2250598707b058c4077db104b73">&#9670;&#160;</a></span>Encendido()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Encendido </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Se llama al apretar la tecla 1. Enciende el dispositivo. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00098">98</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenpractica_8c_source.html#l00098">Encendido()</a> y <a class="el" href="examenpractica_8c_source.html#l00070">On</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00236">app_main()</a> y <a class="el" href="examenpractica_8c_source.html#l00098">Encendido()</a>.</p>
+
+</div>
+</div>
+<a id="a20fad54613c0141ff07a386ea70bea27" name="a20fad54613c0141ff07a386ea70bea27"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20fad54613c0141ff07a386ea70bea27">&#9670;&#160;</a></span>FuncTimerDHT11()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FuncTimerDHT11 </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>param</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Función del timer A (cada 1 s). Notifica a la tarea del DHT11. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00116">116</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenpractica_8c_source.html#l00116">FuncTimerDHT11()</a> y <a class="el" href="examenpractica_8c_source.html#l00085">MedirDHT11_task_handle</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00236">app_main()</a> y <a class="el" href="examenpractica_8c_source.html#l00116">FuncTimerDHT11()</a>.</p>
+
+</div>
+</div>
+<a id="a5f294862055ba573865f31312bc09782" name="a5f294862055ba573865f31312bc09782"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f294862055ba573865f31312bc09782">&#9670;&#160;</a></span>FuncTimerRadiacion()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FuncTimerRadiacion </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>param</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Función del timer B (cada 5 s). Notifica a la tarea de radiación. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00125">125</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenpractica_8c_source.html#l00125">FuncTimerRadiacion()</a> y <a class="el" href="examenpractica_8c_source.html#l00090">MedirRadiacion_task_handle</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00236">app_main()</a> y <a class="el" href="examenpractica_8c_source.html#l00125">FuncTimerRadiacion()</a>.</p>
+
+</div>
+</div>
+<a id="aead883590ed5844f3460f11216bd0a61" name="aead883590ed5844f3460f11216bd0a61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aead883590ed5844f3460f11216bd0a61">&#9670;&#160;</a></span>MedirDHT11_task()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MedirDHT11_task </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>pvParameter</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tarea que mide temperatura y humedad, evalúa el riesgo de nevada, envía el mensaje por UART y actualiza los <a class="el" href="group___l_e_d.html#gab6831a7d06c0a2bc69f9b024f6445a80" title="LED driver for the ESP-EDU Board.">LEDs</a>. Si el dispositivo está apagado, apaga los <a class="el" href="group___l_e_d.html#gab6831a7d06c0a2bc69f9b024f6445a80" title="LED driver for the ESP-EDU Board.">LEDs</a>. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00159">159</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenpractica_8c_source.html#l00135">ActualizarLeds()</a>, <a class="el" href="dht11_8c_source.html#l00232">dht11Read()</a>, <a class="el" href="examenpractica_8c_source.html#l00061">HUMEDAD_UMBRAL</a>, <a class="el" href="led_8c_source.html#l00105">LedsOffAll()</a>, <a class="el" href="examenpractica_8c_source.html#l00159">MedirDHT11_task()</a>, <a class="el" href="examenpractica_8c_source.html#l00070">On</a>, <a class="el" href="examenpractica_8c_source.html#l00075">riesgo_nevada</a>, <a class="el" href="examenpractica_8c_source.html#l00080">riesgo_radiacion</a>, <a class="el" href="examenpractica_8c_source.html#l00063">TEMP_MAX</a>, <a class="el" href="examenpractica_8c_source.html#l00062">TEMP_MIN</a>, <a class="el" href="uart__mcu_8h_source.html#l00032">UART_PC</a> y <a class="el" href="uart__mcu_8c_source.html#l00193">UartSendString()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00236">app_main()</a> y <a class="el" href="examenpractica_8c_source.html#l00159">MedirDHT11_task()</a>.</p>
+
+</div>
+</div>
+<a id="a49db5f49f0e5e858a8262948fecf93ad" name="a49db5f49f0e5e858a8262948fecf93ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49db5f49f0e5e858a8262948fecf93ad">&#9670;&#160;</a></span>MedirRadiacion_task()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MedirRadiacion_task </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>pvParameter</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tarea que mide la radiación, la convierte a mR/h, evalúa si es elevada y envía el mensaje por UART. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00199">199</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenpractica_8c_source.html#l00135">ActualizarLeds()</a>, <a class="el" href="analog__io__mcu_8c_source.html#l00130">AnalogInputReadSingle()</a>, <a class="el" href="analog__io__mcu_8h_source.html#l00032">CH1</a>, <a class="el" href="examenpractica_8c_source.html#l00199">MedirRadiacion_task()</a>, <a class="el" href="examenpractica_8c_source.html#l00070">On</a>, <a class="el" href="examenpractica_8c_source.html#l00064">RADIACION_UMBRAL</a>, <a class="el" href="examenpractica_8c_source.html#l00080">riesgo_radiacion</a>, <a class="el" href="uart__mcu_8h_source.html#l00032">UART_PC</a> y <a class="el" href="uart__mcu_8c_source.html#l00193">UartSendString()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00236">app_main()</a> y <a class="el" href="examenpractica_8c_source.html#l00199">MedirRadiacion_task()</a>.</p>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentación de variables</h2>
+<a id="a9b6e86174019a9701598fb0b36ad66d0" name="a9b6e86174019a9701598fb0b36ad66d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9b6e86174019a9701598fb0b36ad66d0">&#9670;&#160;</a></span>MedirDHT11_task_handle</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TaskHandle_t MedirDHT11_task_handle = NULL</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Handle de la tarea que mide temperatura y humedad. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00085">85</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00236">app_main()</a> y <a class="el" href="examenpractica_8c_source.html#l00116">FuncTimerDHT11()</a>.</p>
+
+</div>
+</div>
+<a id="a2e002e892844578953985eaee27c7837" name="a2e002e892844578953985eaee27c7837"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e002e892844578953985eaee27c7837">&#9670;&#160;</a></span>MedirRadiacion_task_handle</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TaskHandle_t MedirRadiacion_task_handle = NULL</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Handle de la tarea que mide la radiación. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00090">90</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00236">app_main()</a> y <a class="el" href="examenpractica_8c_source.html#l00125">FuncTimerRadiacion()</a>.</p>
+
+</div>
+</div>
+<a id="a31cf15f22d4357e337dfef151b74cac4" name="a31cf15f22d4357e337dfef151b74cac4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a31cf15f22d4357e337dfef151b74cac4">&#9670;&#160;</a></span>On</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool On = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Indica si el dispositivo está encendido (tecla 1) o apagado (tecla 2). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00070">70</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00107">Apagado()</a>, <a class="el" href="examenpractica_8c_source.html#l00098">Encendido()</a>, <a class="el" href="examenpractica_8c_source.html#l00159">MedirDHT11_task()</a> y <a class="el" href="examenpractica_8c_source.html#l00199">MedirRadiacion_task()</a>.</p>
+
+</div>
+</div>
+<a id="afb69c54799a02a890d68eb92db44b401" name="afb69c54799a02a890d68eb92db44b401"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb69c54799a02a890d68eb92db44b401">&#9670;&#160;</a></span>riesgo_nevada</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool riesgo_nevada = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Vale true si hay riesgo de nevada. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00075">75</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00135">ActualizarLeds()</a> y <a class="el" href="examenpractica_8c_source.html#l00159">MedirDHT11_task()</a>.</p>
+
+</div>
+</div>
+<a id="af95e6b10b0d93fbfee68fa117e5c3e78" name="af95e6b10b0d93fbfee68fa117e5c3e78"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af95e6b10b0d93fbfee68fa117e5c3e78">&#9670;&#160;</a></span>riesgo_radiacion</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool riesgo_radiacion = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Vale true si la radiación es elevada. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenpractica_8c_source.html#l00080">80</a> del archivo <a class="el" href="examenpractica_8c_source.html">examenpractica.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenpractica_8c_source.html#l00135">ActualizarLeds()</a>, <a class="el" href="examenpractica_8c_source.html#l00159">MedirDHT11_task()</a> y <a class="el" href="examenpractica_8c_source.html#l00199">MedirRadiacion_task()</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d9edf6c004b4a7ff14fe9ae7a92214ee.html">firmware</a></li><li class="navelem"><a href="dir_429d80758da54da73083af4edd40d0b3.html">projects</a></li><li class="navelem"><a href="dir_378d1facf380a94bdc02e473e7d51cbe.html">examenpractica</a></li><li class="navelem"><a href="dir_a730f24bb922d9ca0d0039e5522d4d0c.html">main</a></li><li class="navelem"><a href="examenpractica_8c.html">examenpractica.c</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>
