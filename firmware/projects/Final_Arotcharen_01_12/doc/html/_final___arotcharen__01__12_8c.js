@@ -1,0 +1,27 @@
+var _final___arotcharen__01__12_8c =
+[
+    [ "CANAL_PH", "_final___arotcharen__01__12_8c.html#a22e18170831ccbbd343a40678a271e4a", null ],
+    [ "GPIO_BOMBA_ACIDA", "_final___arotcharen__01__12_8c.html#aeffacb5c13deb6cacea50e94cee22608", null ],
+    [ "GPIO_BOMBA_AGUA", "_final___arotcharen__01__12_8c.html#a600dff47a21a71d2da1c0d7befbe4ea6", null ],
+    [ "GPIO_BOMBA_BASICA", "_final___arotcharen__01__12_8c.html#a57bc98277c412505e66349c4afc1cdb6", null ],
+    [ "GPIO_HUMEDAD", "_final___arotcharen__01__12_8c.html#abd34bed438dbcf9639b3c2374e9564c1", null ],
+    [ "PERIODO_INFORMAR", "_final___arotcharen__01__12_8c.html#a2cfa3306a48253b4e075576b4dee09bb", null ],
+    [ "PERIODO_MEDICION", "_final___arotcharen__01__12_8c.html#a5cf10d41cfee7ea378cacaa9ee3db07d", null ],
+    [ "PH_ESCALA_X10", "_final___arotcharen__01__12_8c.html#a3ba314d9bf3b2f59c54647c8ab49f5cc", null ],
+    [ "PH_MAX_X10", "_final___arotcharen__01__12_8c.html#a730af9198838b1cf7b38ee4480e8efde", null ],
+    [ "PH_MIN_X10", "_final___arotcharen__01__12_8c.html#a5e2ae8599ba0e0832cdf04dc4cdb8777", null ],
+    [ "TENSION_PH_MAX_MV", "_final___arotcharen__01__12_8c.html#a09465a3d6c155fa367d3fcc56b4b1fc8", null ],
+    [ "Apagado", "_final___arotcharen__01__12_8c.html#af53dba556c3c1dda49f4aed4dec03c73", null ],
+    [ "ApagarBombas", "_final___arotcharen__01__12_8c.html#a6e44ddca3cc9fcca181799aa3cc72d01", null ],
+    [ "app_main", "_final___arotcharen__01__12_8c.html#a630544a7f0a2cc40d8a7fefab7e2fe70", null ],
+    [ "Encendido", "_final___arotcharen__01__12_8c.html#a1077f2250598707b058c4077db104b73", null ],
+    [ "FuncTimerInformar", "_final___arotcharen__01__12_8c.html#a07204a80f26843e160aad10201ab0f84", null ],
+    [ "FuncTimerMedir", "_final___arotcharen__01__12_8c.html#a33cc99a5f431a4c678bc1d9e2c7892c4", null ],
+    [ "Informar_task", "_final___arotcharen__01__12_8c.html#a1b373885295817a7a00833480fc9ee64", null ],
+    [ "Medir_task", "_final___arotcharen__01__12_8c.html#aa11accd9530e2be3b34310efc82ac901", null ],
+    [ "falta_humedad", "_final___arotcharen__01__12_8c.html#a4e5be56b043507bb6d1d590c63bd8463", null ],
+    [ "Informar_task_handle", "_final___arotcharen__01__12_8c.html#ac6d8aac1a81e3dc990e413e612ed9e3c", null ],
+    [ "Medir_task_handle", "_final___arotcharen__01__12_8c.html#ac775c51d06b43d7dcf5458c6864f9577", null ],
+    [ "On", "_final___arotcharen__01__12_8c.html#a9d2defc76051664aa237611ff3b09658", null ],
+    [ "ph_x10", "_final___arotcharen__01__12_8c.html#a52d5ee8937c6d410ed1a791c0a8c40a7", null ]
+];

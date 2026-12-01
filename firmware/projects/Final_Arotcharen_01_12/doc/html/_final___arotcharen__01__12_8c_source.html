@@ -1,0 +1,375 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Examen Final 01/12/26 Arotcharen Jean Pierre: Archivo de código fuente D:/JP/programable/Arotcharen_1C_2025/firmware/projects/Final_Arotcharen_01_12/main/Final_Arotcharen_01_12.c</title>
+<link rel="icon" href="icon.ico" type="image/x-icon" />
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="fiuner.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">Examen Final 01/12/26 Arotcharen Jean Pierre<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Este programa controla la irrigacion automatica de plantas</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_final___arotcharen__01__12_8c_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Final_Arotcharen_01_12.c</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="_final___arotcharen__01__12_8c.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span> </div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span><span class="comment">/*==================[inclusions]=============================================*/</span></div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span><span class="preprocessor">#include &lt;stdio.h&gt;</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span><span class="preprocessor">#include &lt;stdint.h&gt;</span></div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span><span class="preprocessor">#include &lt;stdbool.h&gt;</span></div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="preprocessor">#include &quot;freertos/FreeRTOS.h&quot;</span></div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="preprocessor">#include &quot;freertos/task.h&quot;</span></div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="preprocessor">#include &quot;<a class="code" href="switch_8h.html">switch.h</a>&quot;</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="preprocessor">#include &quot;<a class="code" href="gpio__mcu_8h.html">gpio_mcu.h</a>&quot;</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="preprocessor">#include &quot;<a class="code" href="timer__mcu_8h.html">timer_mcu.h</a>&quot;</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="preprocessor">#include &quot;<a class="code" href="uart__mcu_8h.html">uart_mcu.h</a>&quot;</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="preprocessor">#include &quot;<a class="code" href="analog__io__mcu_8h.html">analog_io_mcu.h</a>&quot;</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span> </div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="comment">/*==================[macros and definitions]=================================*/</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a5cf10d41cfee7ea378cacaa9ee3db07d">   56</a></span><span class="preprocessor">#define PERIODO_MEDICION     3000000   </span><span class="comment">// 3 segundos en microsegundos (timer A)</span></div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a2cfa3306a48253b4e075576b4dee09bb">   57</a></span><span class="preprocessor">#define PERIODO_INFORMAR     5000000   </span><span class="comment">// 5 segundos en microsegundos (timer B)</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span> </div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#abd34bed438dbcf9639b3c2374e9564c1">   59</a></span><span class="preprocessor">#define GPIO_HUMEDAD         GPIO_19   </span><span class="comment">// entrada: sensor de humedad (1 = falta humedad)</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a600dff47a21a71d2da1c0d7befbe4ea6">   60</a></span><span class="preprocessor">#define GPIO_BOMBA_AGUA      GPIO_20   </span><span class="comment">// salida bomba de agua</span></div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#aeffacb5c13deb6cacea50e94cee22608">   61</a></span><span class="preprocessor">#define GPIO_BOMBA_ACIDA     GPIO_21   </span><span class="comment">// salida bomba de solución ácida (baja el pH)</span></div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a57bc98277c412505e66349c4afc1cdb6">   62</a></span><span class="preprocessor">#define GPIO_BOMBA_BASICA    GPIO_22   </span><span class="comment">// salida bomba de solución básica (sube el pH)</span></div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a22e18170831ccbbd343a40678a271e4a">   63</a></span><span class="preprocessor">#define CANAL_PH             CH1       </span><span class="comment">// entrada analógica del sensor de pH</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span> </div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span><span class="comment">// el pH se maneja multiplicado por 10 para no usar float 6,7 = 67</span></div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a3ba314d9bf3b2f59c54647c8ab49f5cc">   66</a></span><span class="preprocessor">#define PH_ESCALA_X10        140       </span><span class="comment">// pH 14 * 10 (corresponde a 3 V)</span></div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a09465a3d6c155fa367d3fcc56b4b1fc8">   67</a></span><span class="preprocessor">#define TENSION_PH_MAX_MV    3000      </span><span class="comment">// 3 V = pH 14</span></div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a5e2ae8599ba0e0832cdf04dc4cdb8777">   68</a></span><span class="preprocessor">#define PH_MIN_X10           60        </span><span class="comment">// pH 6,0 por debajo, bomba básica</span></div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a730af9198838b1cf7b38ee4480e8efde">   69</a></span><span class="preprocessor">#define PH_MAX_X10           67        </span><span class="comment">// pH 6,7 por encima, bomba ácida</span></div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span> </div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span><span class="comment">/*==================[internal data definition]===============================*/</span></div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a9d2defc76051664aa237611ff3b09658">   75</a></span><span class="keyword">volatile</span> <span class="keywordtype">bool</span> <a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a9d2defc76051664aa237611ff3b09658">On</a> = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a4e5be56b043507bb6d1d590c63bd8463">   80</a></span><span class="keyword">volatile</span> <span class="keywordtype">bool</span> <a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a4e5be56b043507bb6d1d590c63bd8463">falta_humedad</a> = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a52d5ee8937c6d410ed1a791c0a8c40a7">   85</a></span><span class="keyword">volatile</span> uint16_t <a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a52d5ee8937c6d410ed1a791c0a8c40a7">ph_x10</a> = 0;</div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#ac775c51d06b43d7dcf5458c6864f9577">   90</a></span>TaskHandle_t <a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#ac775c51d06b43d7dcf5458c6864f9577">Medir_task_handle</a> = NULL;</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#ac6d8aac1a81e3dc990e413e612ed9e3c">   95</a></span>TaskHandle_t <a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#ac6d8aac1a81e3dc990e413e612ed9e3c">Informar_task_handle</a> = NULL;</div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno">   96</span> </div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span><span class="comment">/*==================[internal functions declaration]=========================*/</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span></div>
+<div class="foldopen" id="foldopen00103" data-start="{" data-end="}">
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a1077f2250598707b058c4077db104b73">  103</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="_final___arotcharen__01__12_8c.html#a1077f2250598707b058c4077db104b73">Encendido</a>()</div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>{</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span>    <a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a9d2defc76051664aa237611ff3b09658">On</a> = <span class="keyword">true</span>;</div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span>}</div>
+</div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span></div>
+<div class="foldopen" id="foldopen00112" data-start="{" data-end="}">
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#af53dba556c3c1dda49f4aed4dec03c73">  112</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="_final___arotcharen__01__12_8c.html#af53dba556c3c1dda49f4aed4dec03c73">Apagado</a>()</div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span>{</div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno">  114</span>    <a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a9d2defc76051664aa237611ff3b09658">On</a> = <span class="keyword">false</span>;</div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span>}</div>
+</div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno">  116</span></div>
+<div class="foldopen" id="foldopen00121" data-start="{" data-end="}">
+<div class="line"><a id="l00121" name="l00121"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a33cc99a5f431a4c678bc1d9e2c7892c4">  121</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="_final___arotcharen__01__12_8c.html#a33cc99a5f431a4c678bc1d9e2c7892c4">FuncTimerMedir</a>(<span class="keywordtype">void</span> *param)</div>
+<div class="line"><a id="l00122" name="l00122"></a><span class="lineno">  122</span>{</div>
+<div class="line"><a id="l00123" name="l00123"></a><span class="lineno">  123</span>    vTaskNotifyGiveFromISR(<a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#ac775c51d06b43d7dcf5458c6864f9577">Medir_task_handle</a>, pdFALSE);</div>
+<div class="line"><a id="l00124" name="l00124"></a><span class="lineno">  124</span>}</div>
+</div>
+<div class="line"><a id="l00125" name="l00125"></a><span class="lineno">  125</span></div>
+<div class="foldopen" id="foldopen00130" data-start="{" data-end="}">
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a07204a80f26843e160aad10201ab0f84">  130</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="_final___arotcharen__01__12_8c.html#a07204a80f26843e160aad10201ab0f84">FuncTimerInformar</a>(<span class="keywordtype">void</span> *param)</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>{</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span>    vTaskNotifyGiveFromISR(<a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#ac6d8aac1a81e3dc990e413e612ed9e3c">Informar_task_handle</a>, pdFALSE);</div>
+<div class="line"><a id="l00133" name="l00133"></a><span class="lineno">  133</span>}</div>
+</div>
+<div class="line"><a id="l00134" name="l00134"></a><span class="lineno">  134</span></div>
+<div class="foldopen" id="foldopen00139" data-start="{" data-end="}">
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a6e44ddca3cc9fcca181799aa3cc72d01">  139</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="_final___arotcharen__01__12_8c.html#a6e44ddca3cc9fcca181799aa3cc72d01">ApagarBombas</a>()</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span>{</div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span>    <a class="code hl_function" href="group___g_i_o_p.html#ga30ed9d97406129b9b6390154a7479d70">GPIOOff</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a600dff47a21a71d2da1c0d7befbe4ea6">GPIO_BOMBA_AGUA</a>);</div>
+<div class="line"><a id="l00142" name="l00142"></a><span class="lineno">  142</span>    <a class="code hl_function" href="group___g_i_o_p.html#ga30ed9d97406129b9b6390154a7479d70">GPIOOff</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#aeffacb5c13deb6cacea50e94cee22608">GPIO_BOMBA_ACIDA</a>);</div>
+<div class="line"><a id="l00143" name="l00143"></a><span class="lineno">  143</span>    <a class="code hl_function" href="group___g_i_o_p.html#ga30ed9d97406129b9b6390154a7479d70">GPIOOff</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a57bc98277c412505e66349c4afc1cdb6">GPIO_BOMBA_BASICA</a>);</div>
+<div class="line"><a id="l00144" name="l00144"></a><span class="lineno">  144</span>}</div>
+</div>
+<div class="line"><a id="l00145" name="l00145"></a><span class="lineno">  145</span></div>
+<div class="foldopen" id="foldopen00150" data-start="{" data-end="}">
+<div class="line"><a id="l00150" name="l00150"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#aa11accd9530e2be3b34310efc82ac901">  150</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="_final___arotcharen__01__12_8c.html#aa11accd9530e2be3b34310efc82ac901">Medir_task</a>(<span class="keywordtype">void</span> *pvParameter)</div>
+<div class="line"><a id="l00151" name="l00151"></a><span class="lineno">  151</span>{</div>
+<div class="line"><a id="l00152" name="l00152"></a><span class="lineno">  152</span>    uint16_t tension_mv = 0;</div>
+<div class="line"><a id="l00153" name="l00153"></a><span class="lineno">  153</span> </div>
+<div class="line"><a id="l00154" name="l00154"></a><span class="lineno">  154</span>    <span class="keywordflow">while</span> (<span class="keyword">true</span>)</div>
+<div class="line"><a id="l00155" name="l00155"></a><span class="lineno">  155</span>    {</div>
+<div class="line"><a id="l00156" name="l00156"></a><span class="lineno">  156</span>        ulTaskNotifyTake(pdTRUE, portMAX_DELAY);   <span class="comment">// espera al timer A</span></div>
+<div class="line"><a id="l00157" name="l00157"></a><span class="lineno">  157</span> </div>
+<div class="line"><a id="l00158" name="l00158"></a><span class="lineno">  158</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a9d2defc76051664aa237611ff3b09658">On</a>)</div>
+<div class="line"><a id="l00159" name="l00159"></a><span class="lineno">  159</span>        {</div>
+<div class="line"><a id="l00160" name="l00160"></a><span class="lineno">  160</span>            <span class="comment">/* sensor de humedad */</span></div>
+<div class="line"><a id="l00161" name="l00161"></a><span class="lineno">  161</span>            <a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a4e5be56b043507bb6d1d590c63bd8463">falta_humedad</a> = <a class="code hl_function" href="group___g_i_o_p.html#gab42a477acc6064150000fb4a1bd4305c">GPIORead</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#abd34bed438dbcf9639b3c2374e9564c1">GPIO_HUMEDAD</a>);  <span class="comment">// 1 = falta humedad</span></div>
+<div class="line"><a id="l00162" name="l00162"></a><span class="lineno">  162</span> </div>
+<div class="line"><a id="l00163" name="l00163"></a><span class="lineno">  163</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a4e5be56b043507bb6d1d590c63bd8463">falta_humedad</a>)</div>
+<div class="line"><a id="l00164" name="l00164"></a><span class="lineno">  164</span>                <a class="code hl_function" href="group___g_i_o_p.html#gaba62250f2b0e73a98b6f35fb6078fdb1">GPIOOn</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a600dff47a21a71d2da1c0d7befbe4ea6">GPIO_BOMBA_AGUA</a>);             <span class="comment">// riega</span></div>
+<div class="line"><a id="l00165" name="l00165"></a><span class="lineno">  165</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00166" name="l00166"></a><span class="lineno">  166</span>                <a class="code hl_function" href="group___g_i_o_p.html#ga30ed9d97406129b9b6390154a7479d70">GPIOOff</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a600dff47a21a71d2da1c0d7befbe4ea6">GPIO_BOMBA_AGUA</a>);</div>
+<div class="line"><a id="l00167" name="l00167"></a><span class="lineno">  167</span> </div>
+<div class="line"><a id="l00168" name="l00168"></a><span class="lineno">  168</span>            <span class="comment">/* pH sensor analógico 0-3 V = pH 0-14 */</span></div>
+<div class="line"><a id="l00169" name="l00169"></a><span class="lineno">  169</span>            <a class="code hl_function" href="group___analog___i_o.html#gab5ae00a35744f407072230979e593fd9">AnalogInputReadSingle</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a22e18170831ccbbd343a40678a271e4a">CANAL_PH</a>, &amp;tension_mv);</div>
+<div class="line"><a id="l00170" name="l00170"></a><span class="lineno">  170</span>            <a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a52d5ee8937c6d410ed1a791c0a8c40a7">ph_x10</a> = (uint32_t)tension_mv * <a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a3ba314d9bf3b2f59c54647c8ab49f5cc">PH_ESCALA_X10</a> / <a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a09465a3d6c155fa367d3fcc56b4b1fc8">TENSION_PH_MAX_MV</a>;  <span class="comment">// regla de 3 x10</span></div>
+<div class="line"><a id="l00171" name="l00171"></a><span class="lineno">  171</span> </div>
+<div class="line"><a id="l00172" name="l00172"></a><span class="lineno">  172</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a52d5ee8937c6d410ed1a791c0a8c40a7">ph_x10</a> &lt; <a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a5e2ae8599ba0e0832cdf04dc4cdb8777">PH_MIN_X10</a>)                 <span class="comment">// muy ácido agregar solución básica</span></div>
+<div class="line"><a id="l00173" name="l00173"></a><span class="lineno">  173</span>            {</div>
+<div class="line"><a id="l00174" name="l00174"></a><span class="lineno">  174</span>                <a class="code hl_function" href="group___g_i_o_p.html#gaba62250f2b0e73a98b6f35fb6078fdb1">GPIOOn</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a57bc98277c412505e66349c4afc1cdb6">GPIO_BOMBA_BASICA</a>);</div>
+<div class="line"><a id="l00175" name="l00175"></a><span class="lineno">  175</span>                <a class="code hl_function" href="group___g_i_o_p.html#ga30ed9d97406129b9b6390154a7479d70">GPIOOff</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#aeffacb5c13deb6cacea50e94cee22608">GPIO_BOMBA_ACIDA</a>);</div>
+<div class="line"><a id="l00176" name="l00176"></a><span class="lineno">  176</span>            }</div>
+<div class="line"><a id="l00177" name="l00177"></a><span class="lineno">  177</span>            <span class="keywordflow">else</span> <span class="keywordflow">if</span> (<a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a52d5ee8937c6d410ed1a791c0a8c40a7">ph_x10</a> &gt; <a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a730af9198838b1cf7b38ee4480e8efde">PH_MAX_X10</a>)            <span class="comment">// muy básico agregar solución ácida</span></div>
+<div class="line"><a id="l00178" name="l00178"></a><span class="lineno">  178</span>            {</div>
+<div class="line"><a id="l00179" name="l00179"></a><span class="lineno">  179</span>                <a class="code hl_function" href="group___g_i_o_p.html#gaba62250f2b0e73a98b6f35fb6078fdb1">GPIOOn</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#aeffacb5c13deb6cacea50e94cee22608">GPIO_BOMBA_ACIDA</a>);</div>
+<div class="line"><a id="l00180" name="l00180"></a><span class="lineno">  180</span>                <a class="code hl_function" href="group___g_i_o_p.html#ga30ed9d97406129b9b6390154a7479d70">GPIOOff</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a57bc98277c412505e66349c4afc1cdb6">GPIO_BOMBA_BASICA</a>);</div>
+<div class="line"><a id="l00181" name="l00181"></a><span class="lineno">  181</span>            }</div>
+<div class="line"><a id="l00182" name="l00182"></a><span class="lineno">  182</span>            <span class="keywordflow">else</span>                                     <span class="comment">// pH correcto (entre 6 y 6,7)</span></div>
+<div class="line"><a id="l00183" name="l00183"></a><span class="lineno">  183</span>            {</div>
+<div class="line"><a id="l00184" name="l00184"></a><span class="lineno">  184</span>                <a class="code hl_function" href="group___g_i_o_p.html#ga30ed9d97406129b9b6390154a7479d70">GPIOOff</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#aeffacb5c13deb6cacea50e94cee22608">GPIO_BOMBA_ACIDA</a>);</div>
+<div class="line"><a id="l00185" name="l00185"></a><span class="lineno">  185</span>                <a class="code hl_function" href="group___g_i_o_p.html#ga30ed9d97406129b9b6390154a7479d70">GPIOOff</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a57bc98277c412505e66349c4afc1cdb6">GPIO_BOMBA_BASICA</a>);</div>
+<div class="line"><a id="l00186" name="l00186"></a><span class="lineno">  186</span>            }</div>
+<div class="line"><a id="l00187" name="l00187"></a><span class="lineno">  187</span>        }</div>
+<div class="line"><a id="l00188" name="l00188"></a><span class="lineno">  188</span>        <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00189" name="l00189"></a><span class="lineno">  189</span>        {</div>
+<div class="line"><a id="l00190" name="l00190"></a><span class="lineno">  190</span>            <a class="code hl_function" href="_final___arotcharen__01__12_8c.html#a6e44ddca3cc9fcca181799aa3cc72d01">ApagarBombas</a>();                          <span class="comment">// sistema apagado</span></div>
+<div class="line"><a id="l00191" name="l00191"></a><span class="lineno">  191</span>        }</div>
+<div class="line"><a id="l00192" name="l00192"></a><span class="lineno">  192</span>    }</div>
+<div class="line"><a id="l00193" name="l00193"></a><span class="lineno">  193</span>}</div>
+</div>
+<div class="line"><a id="l00194" name="l00194"></a><span class="lineno">  194</span></div>
+<div class="foldopen" id="foldopen00199" data-start="{" data-end="}">
+<div class="line"><a id="l00199" name="l00199"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a1b373885295817a7a00833480fc9ee64">  199</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="_final___arotcharen__01__12_8c.html#a1b373885295817a7a00833480fc9ee64">Informar_task</a>(<span class="keywordtype">void</span> *pvParameter)</div>
+<div class="line"><a id="l00200" name="l00200"></a><span class="lineno">  200</span>{</div>
+<div class="line"><a id="l00201" name="l00201"></a><span class="lineno">  201</span>    <span class="keywordtype">char</span> mensaje[80];</div>
+<div class="line"><a id="l00202" name="l00202"></a><span class="lineno">  202</span> </div>
+<div class="line"><a id="l00203" name="l00203"></a><span class="lineno">  203</span>    <span class="keywordflow">while</span> (<span class="keyword">true</span>)</div>
+<div class="line"><a id="l00204" name="l00204"></a><span class="lineno">  204</span>    {</div>
+<div class="line"><a id="l00205" name="l00205"></a><span class="lineno">  205</span>        ulTaskNotifyTake(pdTRUE, portMAX_DELAY);   <span class="comment">// espera al timer B</span></div>
+<div class="line"><a id="l00206" name="l00206"></a><span class="lineno">  206</span> </div>
+<div class="line"><a id="l00207" name="l00207"></a><span class="lineno">  207</span>        <span class="keywordflow">if</span> (<a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a9d2defc76051664aa237611ff3b09658">On</a>)</div>
+<div class="line"><a id="l00208" name="l00208"></a><span class="lineno">  208</span>        {</div>
+<div class="line"><a id="l00209" name="l00209"></a><span class="lineno">  209</span>            <span class="comment">// pH con un decimal 65  &quot;6.5&quot; (parte entera = /10)</span></div>
+<div class="line"><a id="l00210" name="l00210"></a><span class="lineno">  210</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a4e5be56b043507bb6d1d590c63bd8463">falta_humedad</a>)</div>
+<div class="line"><a id="l00211" name="l00211"></a><span class="lineno">  211</span>                sprintf(mensaje, <span class="stringliteral">&quot;pH: %d.%d, Humedad incorrecta\r\n&quot;</span>, <a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a52d5ee8937c6d410ed1a791c0a8c40a7">ph_x10</a> / 10, <a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a52d5ee8937c6d410ed1a791c0a8c40a7">ph_x10</a> % 10);</div>
+<div class="line"><a id="l00212" name="l00212"></a><span class="lineno">  212</span>            <span class="keywordflow">else</span></div>
+<div class="line"><a id="l00213" name="l00213"></a><span class="lineno">  213</span>                sprintf(mensaje, <span class="stringliteral">&quot;pH: %d.%d, Humedad correcta\r\n&quot;</span>, <a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a52d5ee8937c6d410ed1a791c0a8c40a7">ph_x10</a> / 10, <a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a52d5ee8937c6d410ed1a791c0a8c40a7">ph_x10</a> % 10);</div>
+<div class="line"><a id="l00214" name="l00214"></a><span class="lineno">  214</span>            <a class="code hl_function" href="group___u_a_r_t.html#ga60db217694ea24ad75fcedda3336a3a8">UartSendString</a>(<a class="code hl_enumvalue" href="group___u_a_r_t.html#gga6e1a445bae87c4cfd26710dbd4657b77af81669fbb473eedf3d1789fcf08d9056">UART_PC</a>, mensaje);</div>
+<div class="line"><a id="l00215" name="l00215"></a><span class="lineno">  215</span> </div>
+<div class="line"><a id="l00216" name="l00216"></a><span class="lineno">  216</span>            <span class="comment">// informa qué bombas están encendidas (mismas condiciones que en Medir_task)</span></div>
+<div class="line"><a id="l00217" name="l00217"></a><span class="lineno">  217</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a4e5be56b043507bb6d1d590c63bd8463">falta_humedad</a>)</div>
+<div class="line"><a id="l00218" name="l00218"></a><span class="lineno">  218</span>                <a class="code hl_function" href="group___u_a_r_t.html#ga60db217694ea24ad75fcedda3336a3a8">UartSendString</a>(<a class="code hl_enumvalue" href="group___u_a_r_t.html#gga6e1a445bae87c4cfd26710dbd4657b77af81669fbb473eedf3d1789fcf08d9056">UART_PC</a>, <span class="stringliteral">&quot;Bomba de agua encendida\r\n&quot;</span>);</div>
+<div class="line"><a id="l00219" name="l00219"></a><span class="lineno">  219</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a52d5ee8937c6d410ed1a791c0a8c40a7">ph_x10</a> &lt; <a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a5e2ae8599ba0e0832cdf04dc4cdb8777">PH_MIN_X10</a>)</div>
+<div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>                <a class="code hl_function" href="group___u_a_r_t.html#ga60db217694ea24ad75fcedda3336a3a8">UartSendString</a>(<a class="code hl_enumvalue" href="group___u_a_r_t.html#gga6e1a445bae87c4cfd26710dbd4657b77af81669fbb473eedf3d1789fcf08d9056">UART_PC</a>, <span class="stringliteral">&quot;Bomba de pHB encendida\r\n&quot;</span>);</div>
+<div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>            <span class="keywordflow">if</span> (<a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#a52d5ee8937c6d410ed1a791c0a8c40a7">ph_x10</a> &gt; <a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a730af9198838b1cf7b38ee4480e8efde">PH_MAX_X10</a>)</div>
+<div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span>                <a class="code hl_function" href="group___u_a_r_t.html#ga60db217694ea24ad75fcedda3336a3a8">UartSendString</a>(<a class="code hl_enumvalue" href="group___u_a_r_t.html#gga6e1a445bae87c4cfd26710dbd4657b77af81669fbb473eedf3d1789fcf08d9056">UART_PC</a>, <span class="stringliteral">&quot;Bomba de pHA encendida\r\n&quot;</span>);</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>        }</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>    }</div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>}</div>
+</div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span> </div>
+<div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span><span class="comment">/*==================[external functions definition]==========================*/</span></div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span></div>
+<div class="foldopen" id="foldopen00233" data-start="{" data-end="}">
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno"><a class="line" href="_final___arotcharen__01__12_8c.html#a630544a7f0a2cc40d8a7fefab7e2fe70">  233</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="_final___arotcharen__01__12_8c.html#a630544a7f0a2cc40d8a7fefab7e2fe70">app_main</a>(<span class="keywordtype">void</span>)</div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>{</div>
+<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>    <span class="comment">/* Definiciones de periféricos */</span></div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span>    <a class="code hl_struct" href="structserial__config__t.html">serial_config_t</a> ControlarUart = {</div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>        .port = <a class="code hl_enumvalue" href="group___u_a_r_t.html#gga6e1a445bae87c4cfd26710dbd4657b77af81669fbb473eedf3d1789fcf08d9056">UART_PC</a>,</div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>        .baud_rate = 115200,</div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>        .func_p = NULL,</div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>        .param_p = NULL</div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>    };</div>
+<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span> </div>
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>    <a class="code hl_struct" href="structanalog__input__config__t.html">analog_input_config_t</a> EntradaPh = {</div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>        .input = <a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a22e18170831ccbbd343a40678a271e4a">CANAL_PH</a>,</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>        .mode = <a class="code hl_enumvalue" href="group___analog___i_o.html#gga51acd785c14953090a3507d4fa8e5939a3b0a8cf9a7759ea8b7c9494eb7fb3dd4">ADC_SINGLE</a>,</div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>        .func_p = NULL,</div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>        .param_p = NULL,</div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>        .sample_frec = 0</div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>    };</div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span> </div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>    <a class="code hl_struct" href="structtimer__config__t.html">timer_config_t</a> timer_medir = {</div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>        .timer = <a class="code hl_enumvalue" href="group___timer.html#ggacc4e64394d03a6e790f8e52c674534d9a179b1231f027eba52fa4ef94ec174598">TIMER_A</a>,</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>        .period = <a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a5cf10d41cfee7ea378cacaa9ee3db07d">PERIODO_MEDICION</a>,</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>        .func_p = <a class="code hl_function" href="_final___arotcharen__01__12_8c.html#a33cc99a5f431a4c678bc1d9e2c7892c4">FuncTimerMedir</a>,</div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>        .param_p = NULL</div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>    };</div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span> </div>
+<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>    <a class="code hl_struct" href="structtimer__config__t.html">timer_config_t</a> timer_informar = {</div>
+<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>        .timer = <a class="code hl_enumvalue" href="group___timer.html#ggacc4e64394d03a6e790f8e52c674534d9a7537925211db58591cb5eeb7ebc7f44f">TIMER_B</a>,</div>
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>        .period = <a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a2cfa3306a48253b4e075576b4dee09bb">PERIODO_INFORMAR</a>,</div>
+<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>        .func_p = <a class="code hl_function" href="_final___arotcharen__01__12_8c.html#a07204a80f26843e160aad10201ab0f84">FuncTimerInformar</a>,</div>
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>        .param_p = NULL</div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>    };</div>
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span> </div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>    <span class="comment">/* Inicialización */</span></div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>    <a class="code hl_function" href="group___switch.html#ga8eb2865a73bf2d2b9fd6760958a0cc3c">SwitchesInit</a>();</div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>    <a class="code hl_function" href="group___g_i_o_p.html#ga10240d283f64bd1b09fca664fda27964">GPIOInit</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#abd34bed438dbcf9639b3c2374e9564c1">GPIO_HUMEDAD</a>, <a class="code hl_enumvalue" href="group___g_i_o_p.html#gga423620ef7d69894833f70cfc395caaa9aa1ea38ffc304a6c32480a65b5fec7302">GPIO_INPUT</a>);          <span class="comment">// sensor de humedad = entrada</span></div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>    <a class="code hl_function" href="group___g_i_o_p.html#ga10240d283f64bd1b09fca664fda27964">GPIOInit</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a600dff47a21a71d2da1c0d7befbe4ea6">GPIO_BOMBA_AGUA</a>, <a class="code hl_enumvalue" href="group___g_i_o_p.html#gga423620ef7d69894833f70cfc395caaa9aa248e73c1faee9c6f072fd91569cf516">GPIO_OUTPUT</a>);      <span class="comment">// bombas = salidas</span></div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>    <a class="code hl_function" href="group___g_i_o_p.html#ga10240d283f64bd1b09fca664fda27964">GPIOInit</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#aeffacb5c13deb6cacea50e94cee22608">GPIO_BOMBA_ACIDA</a>, <a class="code hl_enumvalue" href="group___g_i_o_p.html#gga423620ef7d69894833f70cfc395caaa9aa248e73c1faee9c6f072fd91569cf516">GPIO_OUTPUT</a>);</div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>    <a class="code hl_function" href="group___g_i_o_p.html#ga10240d283f64bd1b09fca664fda27964">GPIOInit</a>(<a class="code hl_define" href="_final___arotcharen__01__12_8c.html#a57bc98277c412505e66349c4afc1cdb6">GPIO_BOMBA_BASICA</a>, <a class="code hl_enumvalue" href="group___g_i_o_p.html#gga423620ef7d69894833f70cfc395caaa9aa248e73c1faee9c6f072fd91569cf516">GPIO_OUTPUT</a>);</div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>    <a class="code hl_function" href="_final___arotcharen__01__12_8c.html#a6e44ddca3cc9fcca181799aa3cc72d01">ApagarBombas</a>();                              <span class="comment">// arrancan apagadas</span></div>
+<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>    <a class="code hl_function" href="group___u_a_r_t.html#ga440f6a03dfd8b310f5fdf42c3bf20c42">UartInit</a>(&amp;ControlarUart);</div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>    <a class="code hl_function" href="group___analog___i_o.html#ga24ce5556aa4682468220b982f151cdfe">AnalogInputInit</a>(&amp;EntradaPh);</div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>    <a class="code hl_function" href="group___timer.html#gae8617c0d176463a60441464ad26563f6">TimerInit</a>(&amp;timer_medir);</div>
+<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>    <a class="code hl_function" href="group___timer.html#gae8617c0d176463a60441464ad26563f6">TimerInit</a>(&amp;timer_informar);</div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span> </div>
+<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>    <span class="comment">/* Teclas */</span></div>
+<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>    <a class="code hl_function" href="group___switch.html#ga9847b9081e3cb39dd3ec01eaee8323b2">SwitchActivInt</a>(<a class="code hl_enumvalue" href="group___switch.html#gga8caa2df6d25fea5a14eb4533df1d5cfaa24caa46485c5fec2211b3ebd8a1eee77">SWITCH_1</a>, &amp;<a class="code hl_function" href="_final___arotcharen__01__12_8c.html#a1077f2250598707b058c4077db104b73">Encendido</a>, NULL);</div>
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>    <a class="code hl_function" href="group___switch.html#ga9847b9081e3cb39dd3ec01eaee8323b2">SwitchActivInt</a>(<a class="code hl_enumvalue" href="group___switch.html#gga8caa2df6d25fea5a14eb4533df1d5cfaa73fda67835d5d51aa9251fee781a7434">SWITCH_2</a>, &amp;<a class="code hl_function" href="_final___arotcharen__01__12_8c.html#af53dba556c3c1dda49f4aed4dec03c73">Apagado</a>, NULL);</div>
+<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span> </div>
+<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>    <span class="comment">/* Tareas (antes de TimerStart) */</span></div>
+<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>    xTaskCreate(&amp;<a class="code hl_function" href="_final___arotcharen__01__12_8c.html#aa11accd9530e2be3b34310efc82ac901">Medir_task</a>, <span class="stringliteral">&quot;Medir&quot;</span>, 4096, NULL, 5, &amp;<a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#ac775c51d06b43d7dcf5458c6864f9577">Medir_task_handle</a>);</div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>    xTaskCreate(&amp;<a class="code hl_function" href="_final___arotcharen__01__12_8c.html#a1b373885295817a7a00833480fc9ee64">Informar_task</a>, <span class="stringliteral">&quot;Informar&quot;</span>, 4096, NULL, 5, &amp;<a class="code hl_variable" href="_final___arotcharen__01__12_8c.html#ac6d8aac1a81e3dc990e413e612ed9e3c">Informar_task_handle</a>);</div>
+<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span> </div>
+<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>    <span class="comment">/* Arranque de timers */</span></div>
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>    <a class="code hl_function" href="group___timer.html#ga0b1779c5b8f91cc83c8bfd127071ea2f">TimerStart</a>(timer_medir.<a class="code hl_variable" href="structtimer__config__t.html#ab83043b8038c5e630f6a2a05ea007e49">timer</a>);</div>
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>    <a class="code hl_function" href="group___timer.html#ga0b1779c5b8f91cc83c8bfd127071ea2f">TimerStart</a>(timer_informar.<a class="code hl_variable" href="structtimer__config__t.html#ab83043b8038c5e630f6a2a05ea007e49">timer</a>);</div>
+<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>}</div>
+</div>
+<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span><span class="comment">/*==================[end of file]============================================*/</span></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a07204a80f26843e160aad10201ab0f84"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a07204a80f26843e160aad10201ab0f84">FuncTimerInformar</a></div><div class="ttdeci">void FuncTimerInformar(void *param)</div><div class="ttdoc">Función del timer [B] cada 5 s. Notifica a la tarea que informa.</div><div class="ttdef"><b>Definición</b> <a href="#l00130">Final_Arotcharen_01_12.c:130</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a09465a3d6c155fa367d3fcc56b4b1fc8"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a09465a3d6c155fa367d3fcc56b4b1fc8">TENSION_PH_MAX_MV</a></div><div class="ttdeci">#define TENSION_PH_MAX_MV</div><div class="ttdef"><b>Definición</b> <a href="#l00067">Final_Arotcharen_01_12.c:67</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a1077f2250598707b058c4077db104b73"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a1077f2250598707b058c4077db104b73">Encendido</a></div><div class="ttdeci">void Encendido()</div><div class="ttdoc">Se llama al apretar la tecla 1. Enciende el sistema.</div><div class="ttdef"><b>Definición</b> <a href="#l00103">Final_Arotcharen_01_12.c:103</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a1b373885295817a7a00833480fc9ee64"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a1b373885295817a7a00833480fc9ee64">Informar_task</a></div><div class="ttdeci">void Informar_task(void *pvParameter)</div><div class="ttdoc">Tarea que envía por UART el pH, el estado de la humedad y las bombas encendidas.</div><div class="ttdef"><b>Definición</b> <a href="#l00199">Final_Arotcharen_01_12.c:199</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a22e18170831ccbbd343a40678a271e4a"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a22e18170831ccbbd343a40678a271e4a">CANAL_PH</a></div><div class="ttdeci">#define CANAL_PH</div><div class="ttdef"><b>Definición</b> <a href="#l00063">Final_Arotcharen_01_12.c:63</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a2cfa3306a48253b4e075576b4dee09bb"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a2cfa3306a48253b4e075576b4dee09bb">PERIODO_INFORMAR</a></div><div class="ttdeci">#define PERIODO_INFORMAR</div><div class="ttdef"><b>Definición</b> <a href="#l00057">Final_Arotcharen_01_12.c:57</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a33cc99a5f431a4c678bc1d9e2c7892c4"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a33cc99a5f431a4c678bc1d9e2c7892c4">FuncTimerMedir</a></div><div class="ttdeci">void FuncTimerMedir(void *param)</div><div class="ttdoc">Función del timer [A] cada 3 s. Notifica a la tarea de medición.</div><div class="ttdef"><b>Definición</b> <a href="#l00121">Final_Arotcharen_01_12.c:121</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a3ba314d9bf3b2f59c54647c8ab49f5cc"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a3ba314d9bf3b2f59c54647c8ab49f5cc">PH_ESCALA_X10</a></div><div class="ttdeci">#define PH_ESCALA_X10</div><div class="ttdef"><b>Definición</b> <a href="#l00066">Final_Arotcharen_01_12.c:66</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a4e5be56b043507bb6d1d590c63bd8463"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a4e5be56b043507bb6d1d590c63bd8463">falta_humedad</a></div><div class="ttdeci">volatile bool falta_humedad</div><div class="ttdoc">true si el sensor indica que falta humedad.</div><div class="ttdef"><b>Definición</b> <a href="#l00080">Final_Arotcharen_01_12.c:80</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a52d5ee8937c6d410ed1a791c0a8c40a7"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a52d5ee8937c6d410ed1a791c0a8c40a7">ph_x10</a></div><div class="ttdeci">volatile uint16_t ph_x10</div><div class="ttdoc">Último pH medido, multiplicado por 10 para que no haya floats (65 = pH 6,5).</div><div class="ttdef"><b>Definición</b> <a href="#l00085">Final_Arotcharen_01_12.c:85</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a57bc98277c412505e66349c4afc1cdb6"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a57bc98277c412505e66349c4afc1cdb6">GPIO_BOMBA_BASICA</a></div><div class="ttdeci">#define GPIO_BOMBA_BASICA</div><div class="ttdef"><b>Definición</b> <a href="#l00062">Final_Arotcharen_01_12.c:62</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a5cf10d41cfee7ea378cacaa9ee3db07d"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a5cf10d41cfee7ea378cacaa9ee3db07d">PERIODO_MEDICION</a></div><div class="ttdeci">#define PERIODO_MEDICION</div><div class="ttdef"><b>Definición</b> <a href="#l00056">Final_Arotcharen_01_12.c:56</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a5e2ae8599ba0e0832cdf04dc4cdb8777"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a5e2ae8599ba0e0832cdf04dc4cdb8777">PH_MIN_X10</a></div><div class="ttdeci">#define PH_MIN_X10</div><div class="ttdef"><b>Definición</b> <a href="#l00068">Final_Arotcharen_01_12.c:68</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a600dff47a21a71d2da1c0d7befbe4ea6"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a600dff47a21a71d2da1c0d7befbe4ea6">GPIO_BOMBA_AGUA</a></div><div class="ttdeci">#define GPIO_BOMBA_AGUA</div><div class="ttdef"><b>Definición</b> <a href="#l00060">Final_Arotcharen_01_12.c:60</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a630544a7f0a2cc40d8a7fefab7e2fe70"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a630544a7f0a2cc40d8a7fefab7e2fe70">app_main</a></div><div class="ttdeci">void app_main(void)</div><div class="ttdoc">Función principal: configura periféricos, crea tareas y arranca timers.</div><div class="ttdef"><b>Definición</b> <a href="#l00233">Final_Arotcharen_01_12.c:233</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a6e44ddca3cc9fcca181799aa3cc72d01"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a6e44ddca3cc9fcca181799aa3cc72d01">ApagarBombas</a></div><div class="ttdeci">void ApagarBombas()</div><div class="ttdoc">Apaga las tres bombas.</div><div class="ttdef"><b>Definición</b> <a href="#l00139">Final_Arotcharen_01_12.c:139</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a730af9198838b1cf7b38ee4480e8efde"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a730af9198838b1cf7b38ee4480e8efde">PH_MAX_X10</a></div><div class="ttdeci">#define PH_MAX_X10</div><div class="ttdef"><b>Definición</b> <a href="#l00069">Final_Arotcharen_01_12.c:69</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_a9d2defc76051664aa237611ff3b09658"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#a9d2defc76051664aa237611ff3b09658">On</a></div><div class="ttdeci">volatile bool On</div><div class="ttdoc">true = sistema encendido (tecla 1), false = apagado (tecla 2).</div><div class="ttdef"><b>Definición</b> <a href="#l00075">Final_Arotcharen_01_12.c:75</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_aa11accd9530e2be3b34310efc82ac901"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#aa11accd9530e2be3b34310efc82ac901">Medir_task</a></div><div class="ttdeci">void Medir_task(void *pvParameter)</div><div class="ttdoc">Tarea que lee humedad y pH y controla las bombas.</div><div class="ttdef"><b>Definición</b> <a href="#l00150">Final_Arotcharen_01_12.c:150</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_abd34bed438dbcf9639b3c2374e9564c1"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#abd34bed438dbcf9639b3c2374e9564c1">GPIO_HUMEDAD</a></div><div class="ttdeci">#define GPIO_HUMEDAD</div><div class="ttdef"><b>Definición</b> <a href="#l00059">Final_Arotcharen_01_12.c:59</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_ac6d8aac1a81e3dc990e413e612ed9e3c"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#ac6d8aac1a81e3dc990e413e612ed9e3c">Informar_task_handle</a></div><div class="ttdeci">TaskHandle_t Informar_task_handle</div><div class="ttdoc">Handle de la tarea que informa por UART.</div><div class="ttdef"><b>Definición</b> <a href="#l00095">Final_Arotcharen_01_12.c:95</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_ac775c51d06b43d7dcf5458c6864f9577"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#ac775c51d06b43d7dcf5458c6864f9577">Medir_task_handle</a></div><div class="ttdeci">TaskHandle_t Medir_task_handle</div><div class="ttdoc">Handle de la tarea que mide y controla las bombas.</div><div class="ttdef"><b>Definición</b> <a href="#l00090">Final_Arotcharen_01_12.c:90</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_aeffacb5c13deb6cacea50e94cee22608"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#aeffacb5c13deb6cacea50e94cee22608">GPIO_BOMBA_ACIDA</a></div><div class="ttdeci">#define GPIO_BOMBA_ACIDA</div><div class="ttdef"><b>Definición</b> <a href="#l00061">Final_Arotcharen_01_12.c:61</a></div></div>
+<div class="ttc" id="a_final___arotcharen__01__12_8c_html_af53dba556c3c1dda49f4aed4dec03c73"><div class="ttname"><a href="_final___arotcharen__01__12_8c.html#af53dba556c3c1dda49f4aed4dec03c73">Apagado</a></div><div class="ttdeci">void Apagado()</div><div class="ttdoc">Se llama al apretar la tecla 2. Apaga el sistema.</div><div class="ttdef"><b>Definición</b> <a href="#l00112">Final_Arotcharen_01_12.c:112</a></div></div>
+<div class="ttc" id="aanalog__io__mcu_8h_html"><div class="ttname"><a href="analog__io__mcu_8h.html">analog_io_mcu.h</a></div></div>
+<div class="ttc" id="agpio__mcu_8h_html"><div class="ttname"><a href="gpio__mcu_8h.html">gpio_mcu.h</a></div></div>
+<div class="ttc" id="agroup___analog___i_o_html_ga24ce5556aa4682468220b982f151cdfe"><div class="ttname"><a href="group___analog___i_o.html#ga24ce5556aa4682468220b982f151cdfe">AnalogInputInit</a></div><div class="ttdeci">void AnalogInputInit(analog_input_config_t *config)</div><div class="ttdoc">Analog input initialization.</div><div class="ttdef"><b>Definición</b> <a href="analog__io__mcu_8c_source.html#l00045">analog_io_mcu.c:45</a></div></div>
+<div class="ttc" id="agroup___analog___i_o_html_gab5ae00a35744f407072230979e593fd9"><div class="ttname"><a href="group___analog___i_o.html#gab5ae00a35744f407072230979e593fd9">AnalogInputReadSingle</a></div><div class="ttdeci">void AnalogInputReadSingle(adc_ch_t channel, uint16_t *value)</div><div class="ttdoc">Read single channel.</div><div class="ttdef"><b>Definición</b> <a href="analog__io__mcu_8c_source.html#l00130">analog_io_mcu.c:130</a></div></div>
+<div class="ttc" id="agroup___analog___i_o_html_gga51acd785c14953090a3507d4fa8e5939a3b0a8cf9a7759ea8b7c9494eb7fb3dd4"><div class="ttname"><a href="group___analog___i_o.html#gga51acd785c14953090a3507d4fa8e5939a3b0a8cf9a7759ea8b7c9494eb7fb3dd4">ADC_SINGLE</a></div><div class="ttdeci">@ ADC_SINGLE</div><div class="ttdef"><b>Definición</b> <a href="analog__io__mcu_8h_source.html#l00038">analog_io_mcu.h:38</a></div></div>
+<div class="ttc" id="agroup___g_i_o_p_html_ga10240d283f64bd1b09fca664fda27964"><div class="ttname"><a href="group___g_i_o_p.html#ga10240d283f64bd1b09fca664fda27964">GPIOInit</a></div><div class="ttdeci">void GPIOInit(gpio_t pin, io_t io)</div><div class="ttdoc">GPIO initialization.</div><div class="ttdef"><b>Definición</b> <a href="gpio__mcu_8c_source.html#l00067">gpio_mcu.c:67</a></div></div>
+<div class="ttc" id="agroup___g_i_o_p_html_ga30ed9d97406129b9b6390154a7479d70"><div class="ttname"><a href="group___g_i_o_p.html#ga30ed9d97406129b9b6390154a7479d70">GPIOOff</a></div><div class="ttdeci">void GPIOOff(gpio_t pin)</div><div class="ttdoc">Change GPIO state to low.</div><div class="ttdef"><b>Definición</b> <a href="gpio__mcu_8c_source.html#l00086">gpio_mcu.c:86</a></div></div>
+<div class="ttc" id="agroup___g_i_o_p_html_gab42a477acc6064150000fb4a1bd4305c"><div class="ttname"><a href="group___g_i_o_p.html#gab42a477acc6064150000fb4a1bd4305c">GPIORead</a></div><div class="ttdeci">bool GPIORead(gpio_t pin)</div><div class="ttdoc">Reads GPIO state.</div><div class="ttdef"><b>Definición</b> <a href="gpio__mcu_8c_source.html#l00101">gpio_mcu.c:101</a></div></div>
+<div class="ttc" id="agroup___g_i_o_p_html_gaba62250f2b0e73a98b6f35fb6078fdb1"><div class="ttname"><a href="group___g_i_o_p.html#gaba62250f2b0e73a98b6f35fb6078fdb1">GPIOOn</a></div><div class="ttdeci">void GPIOOn(gpio_t pin)</div><div class="ttdoc">Change GPIO state to high.</div><div class="ttdef"><b>Definición</b> <a href="gpio__mcu_8c_source.html#l00081">gpio_mcu.c:81</a></div></div>
+<div class="ttc" id="agroup___g_i_o_p_html_gga423620ef7d69894833f70cfc395caaa9aa1ea38ffc304a6c32480a65b5fec7302"><div class="ttname"><a href="group___g_i_o_p.html#gga423620ef7d69894833f70cfc395caaa9aa1ea38ffc304a6c32480a65b5fec7302">GPIO_INPUT</a></div><div class="ttdeci">@ GPIO_INPUT</div><div class="ttdef"><b>Definición</b> <a href="gpio__mcu_8h_source.html#l00043">gpio_mcu.h:43</a></div></div>
+<div class="ttc" id="agroup___g_i_o_p_html_gga423620ef7d69894833f70cfc395caaa9aa248e73c1faee9c6f072fd91569cf516"><div class="ttname"><a href="group___g_i_o_p.html#gga423620ef7d69894833f70cfc395caaa9aa248e73c1faee9c6f072fd91569cf516">GPIO_OUTPUT</a></div><div class="ttdeci">@ GPIO_OUTPUT</div><div class="ttdef"><b>Definición</b> <a href="gpio__mcu_8h_source.html#l00044">gpio_mcu.h:44</a></div></div>
+<div class="ttc" id="agroup___switch_html_ga8eb2865a73bf2d2b9fd6760958a0cc3c"><div class="ttname"><a href="group___switch.html#ga8eb2865a73bf2d2b9fd6760958a0cc3c">SwitchesInit</a></div><div class="ttdeci">int8_t SwitchesInit(void)</div><div class="ttdoc">ESP-EDU switches initialization.</div><div class="ttdef"><b>Definición</b> <a href="switch_8c_source.html#l00029">switch.c:29</a></div></div>
+<div class="ttc" id="agroup___switch_html_ga9847b9081e3cb39dd3ec01eaee8323b2"><div class="ttname"><a href="group___switch.html#ga9847b9081e3cb39dd3ec01eaee8323b2">SwitchActivInt</a></div><div class="ttdeci">void SwitchActivInt(switch_t tec, void *ptrIntFunc, void *args)</div><div class="ttdoc">Enables the interruption of a particular key and assigns a callback function.</div><div class="ttdef"><b>Definición</b> <a href="switch_8c_source.html#l00047">switch.c:47</a></div></div>
+<div class="ttc" id="agroup___switch_html_gga8caa2df6d25fea5a14eb4533df1d5cfaa24caa46485c5fec2211b3ebd8a1eee77"><div class="ttname"><a href="group___switch.html#gga8caa2df6d25fea5a14eb4533df1d5cfaa24caa46485c5fec2211b3ebd8a1eee77">SWITCH_1</a></div><div class="ttdeci">@ SWITCH_1</div><div class="ttdef"><b>Definición</b> <a href="switch_8h_source.html#l00032">switch.h:32</a></div></div>
+<div class="ttc" id="agroup___switch_html_gga8caa2df6d25fea5a14eb4533df1d5cfaa73fda67835d5d51aa9251fee781a7434"><div class="ttname"><a href="group___switch.html#gga8caa2df6d25fea5a14eb4533df1d5cfaa73fda67835d5d51aa9251fee781a7434">SWITCH_2</a></div><div class="ttdeci">@ SWITCH_2</div><div class="ttdef"><b>Definición</b> <a href="switch_8h_source.html#l00033">switch.h:33</a></div></div>
+<div class="ttc" id="agroup___timer_html_ga0b1779c5b8f91cc83c8bfd127071ea2f"><div class="ttname"><a href="group___timer.html#ga0b1779c5b8f91cc83c8bfd127071ea2f">TimerStart</a></div><div class="ttdeci">void TimerStart(timer_mcu_t timer)</div><div class="ttdoc">Start timer count.</div><div class="ttdef"><b>Definición</b> <a href="timer__mcu_8c_source.html#l00116">timer_mcu.c:116</a></div></div>
+<div class="ttc" id="agroup___timer_html_gae8617c0d176463a60441464ad26563f6"><div class="ttname"><a href="group___timer.html#gae8617c0d176463a60441464ad26563f6">TimerInit</a></div><div class="ttdeci">void TimerInit(timer_config_t *timer_ini)</div><div class="ttdoc">Timer initialization.</div><div class="ttdef"><b>Definición</b> <a href="timer__mcu_8c_source.html#l00067">timer_mcu.c:67</a></div></div>
+<div class="ttc" id="agroup___timer_html_ggacc4e64394d03a6e790f8e52c674534d9a179b1231f027eba52fa4ef94ec174598"><div class="ttname"><a href="group___timer.html#ggacc4e64394d03a6e790f8e52c674534d9a179b1231f027eba52fa4ef94ec174598">TIMER_A</a></div><div class="ttdeci">@ TIMER_A</div><div class="ttdef"><b>Definición</b> <a href="timer__mcu_8h_source.html#l00032">timer_mcu.h:32</a></div></div>
+<div class="ttc" id="agroup___timer_html_ggacc4e64394d03a6e790f8e52c674534d9a7537925211db58591cb5eeb7ebc7f44f"><div class="ttname"><a href="group___timer.html#ggacc4e64394d03a6e790f8e52c674534d9a7537925211db58591cb5eeb7ebc7f44f">TIMER_B</a></div><div class="ttdeci">@ TIMER_B</div><div class="ttdef"><b>Definición</b> <a href="timer__mcu_8h_source.html#l00033">timer_mcu.h:33</a></div></div>
+<div class="ttc" id="agroup___u_a_r_t_html_ga440f6a03dfd8b310f5fdf42c3bf20c42"><div class="ttname"><a href="group___u_a_r_t.html#ga440f6a03dfd8b310f5fdf42c3bf20c42">UartInit</a></div><div class="ttdeci">void UartInit(serial_config_t *port_config)</div><div class="ttdoc">Serial port initialization.</div><div class="ttdef"><b>Definición</b> <a href="uart__mcu_8c_source.html#l00107">uart_mcu.c:107</a></div></div>
+<div class="ttc" id="agroup___u_a_r_t_html_ga60db217694ea24ad75fcedda3336a3a8"><div class="ttname"><a href="group___u_a_r_t.html#ga60db217694ea24ad75fcedda3336a3a8">UartSendString</a></div><div class="ttdeci">void UartSendString(uart_mcu_port_t port, const char *msg)</div><div class="ttdoc">Send a String trough serial port.</div><div class="ttdef"><b>Definición</b> <a href="uart__mcu_8c_source.html#l00193">uart_mcu.c:193</a></div></div>
+<div class="ttc" id="agroup___u_a_r_t_html_gga6e1a445bae87c4cfd26710dbd4657b77af81669fbb473eedf3d1789fcf08d9056"><div class="ttname"><a href="group___u_a_r_t.html#gga6e1a445bae87c4cfd26710dbd4657b77af81669fbb473eedf3d1789fcf08d9056">UART_PC</a></div><div class="ttdeci">@ UART_PC</div><div class="ttdef"><b>Definición</b> <a href="uart__mcu_8h_source.html#l00032">uart_mcu.h:32</a></div></div>
+<div class="ttc" id="astructanalog__input__config__t_html"><div class="ttname"><a href="structanalog__input__config__t.html">analog_input_config_t</a></div><div class="ttdoc">Analog inputs config structure.</div><div class="ttdef"><b>Definición</b> <a href="analog__io__mcu_8h_source.html#l00048">analog_io_mcu.h:48</a></div></div>
+<div class="ttc" id="astructserial__config__t_html"><div class="ttname"><a href="structserial__config__t.html">serial_config_t</a></div><div class="ttdoc">Serial port configuration struct.</div><div class="ttdef"><b>Definición</b> <a href="uart__mcu_8h_source.html#l00038">uart_mcu.h:38</a></div></div>
+<div class="ttc" id="astructtimer__config__t_html"><div class="ttname"><a href="structtimer__config__t.html">timer_config_t</a></div><div class="ttdoc">Timer configuration struct.</div><div class="ttdef"><b>Definición</b> <a href="timer__mcu_8h_source.html#l00039">timer_mcu.h:39</a></div></div>
+<div class="ttc" id="astructtimer__config__t_html_ab83043b8038c5e630f6a2a05ea007e49"><div class="ttname"><a href="structtimer__config__t.html#ab83043b8038c5e630f6a2a05ea007e49">timer_config_t::timer</a></div><div class="ttdeci">timer_mcu_t timer</div><div class="ttdef"><b>Definición</b> <a href="timer__mcu_8h_source.html#l00040">timer_mcu.h:40</a></div></div>
+<div class="ttc" id="aswitch_8h_html"><div class="ttname"><a href="switch_8h.html">switch.h</a></div></div>
+<div class="ttc" id="atimer__mcu_8h_html"><div class="ttname"><a href="timer__mcu_8h.html">timer_mcu.h</a></div></div>
+<div class="ttc" id="auart__mcu_8h_html"><div class="ttname"><a href="uart__mcu_8h.html">uart_mcu.h</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d9edf6c004b4a7ff14fe9ae7a92214ee.html">firmware</a></li><li class="navelem"><a href="dir_429d80758da54da73083af4edd40d0b3.html">projects</a></li><li class="navelem"><a href="dir_d02a8d8b4c66c7d45efc483c601ecde0.html">Final_Arotcharen_01_12</a></li><li class="navelem"><a href="dir_1d36ed31be50dce41a04eab6e21b41d6.html">main</a></li><li class="navelem"><a href="_final___arotcharen__01__12_8c.html">Final_Arotcharen_01_12.c</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,671 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Examen Final 01/12/26 Arotcharen Jean Pierre: Referencia del archivo D:/JP/programable/Arotcharen_1C_2025/firmware/projects/Final_Arotcharen_01_12/main/Final_Arotcharen_01_12.c</title>
+<link rel="icon" href="icon.ico" type="image/x-icon" />
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="fiuner.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">Examen Final 01/12/26 Arotcharen Jean Pierre<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Este programa controla la irrigacion automatica de plantas</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('_final___arotcharen__01__12_8c.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referencia del archivo Final_Arotcharen_01_12.c</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;stdio.h&gt;</code><br />
+<code>#include &lt;stdint.h&gt;</code><br />
+<code>#include &lt;stdbool.h&gt;</code><br />
+<code>#include &quot;freertos/FreeRTOS.h&quot;</code><br />
+<code>#include &quot;freertos/task.h&quot;</code><br />
+<code>#include &quot;<a class="el" href="switch_8h_source.html">switch.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="gpio__mcu_8h_source.html">gpio_mcu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="timer__mcu_8h_source.html">timer_mcu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="uart__mcu_8h_source.html">uart_mcu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="analog__io__mcu_8h_source.html">analog_io_mcu.h</a>&quot;</code><br />
+</div>
+<p><a href="_final___arotcharen__01__12_8c_source.html">Ir al código fuente de este archivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
+defines</h2></td></tr>
+<tr class="memitem:a5cf10d41cfee7ea378cacaa9ee3db07d" id="r_a5cf10d41cfee7ea378cacaa9ee3db07d"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a5cf10d41cfee7ea378cacaa9ee3db07d">PERIODO_MEDICION</a>&#160;&#160;&#160;3000000</td></tr>
+<tr class="memitem:a2cfa3306a48253b4e075576b4dee09bb" id="r_a2cfa3306a48253b4e075576b4dee09bb"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a2cfa3306a48253b4e075576b4dee09bb">PERIODO_INFORMAR</a>&#160;&#160;&#160;5000000</td></tr>
+<tr class="memitem:abd34bed438dbcf9639b3c2374e9564c1" id="r_abd34bed438dbcf9639b3c2374e9564c1"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#abd34bed438dbcf9639b3c2374e9564c1">GPIO_HUMEDAD</a>&#160;&#160;&#160;<a class="el" href="group___g_i_o_p.html#ggaf65604147d0244c9b13cfdc865ad5393aa2918c94bcf473e7ff31138b6333f847">GPIO_19</a></td></tr>
+<tr class="memitem:a600dff47a21a71d2da1c0d7befbe4ea6" id="r_a600dff47a21a71d2da1c0d7befbe4ea6"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a600dff47a21a71d2da1c0d7befbe4ea6">GPIO_BOMBA_AGUA</a>&#160;&#160;&#160;<a class="el" href="group___g_i_o_p.html#ggaf65604147d0244c9b13cfdc865ad5393a081be372da926e3ca6f612b267854e95">GPIO_20</a></td></tr>
+<tr class="memitem:aeffacb5c13deb6cacea50e94cee22608" id="r_aeffacb5c13deb6cacea50e94cee22608"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aeffacb5c13deb6cacea50e94cee22608">GPIO_BOMBA_ACIDA</a>&#160;&#160;&#160;<a class="el" href="group___g_i_o_p.html#ggaf65604147d0244c9b13cfdc865ad5393a32ff7e9a2f00d396ff2b2b62af571d7c">GPIO_21</a></td></tr>
+<tr class="memitem:a57bc98277c412505e66349c4afc1cdb6" id="r_a57bc98277c412505e66349c4afc1cdb6"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a57bc98277c412505e66349c4afc1cdb6">GPIO_BOMBA_BASICA</a>&#160;&#160;&#160;<a class="el" href="group___g_i_o_p.html#ggaf65604147d0244c9b13cfdc865ad5393aca7c5f2acf755d61b35d05ea921c79eb">GPIO_22</a></td></tr>
+<tr class="memitem:a22e18170831ccbbd343a40678a271e4a" id="r_a22e18170831ccbbd343a40678a271e4a"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a22e18170831ccbbd343a40678a271e4a">CANAL_PH</a>&#160;&#160;&#160;<a class="el" href="group___analog___i_o.html#gga4ebdf50515e5d73c58c24fd1491770dca703cf81b7a9530ba8650e0ee2f29d68e">CH1</a></td></tr>
+<tr class="memitem:a3ba314d9bf3b2f59c54647c8ab49f5cc" id="r_a3ba314d9bf3b2f59c54647c8ab49f5cc"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a3ba314d9bf3b2f59c54647c8ab49f5cc">PH_ESCALA_X10</a>&#160;&#160;&#160;140</td></tr>
+<tr class="memitem:a09465a3d6c155fa367d3fcc56b4b1fc8" id="r_a09465a3d6c155fa367d3fcc56b4b1fc8"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a09465a3d6c155fa367d3fcc56b4b1fc8">TENSION_PH_MAX_MV</a>&#160;&#160;&#160;3000</td></tr>
+<tr class="memitem:a5e2ae8599ba0e0832cdf04dc4cdb8777" id="r_a5e2ae8599ba0e0832cdf04dc4cdb8777"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a5e2ae8599ba0e0832cdf04dc4cdb8777">PH_MIN_X10</a>&#160;&#160;&#160;60</td></tr>
+<tr class="memitem:a730af9198838b1cf7b38ee4480e8efde" id="r_a730af9198838b1cf7b38ee4480e8efde"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a730af9198838b1cf7b38ee4480e8efde">PH_MAX_X10</a>&#160;&#160;&#160;67</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:a1077f2250598707b058c4077db104b73" id="r_a1077f2250598707b058c4077db104b73"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1077f2250598707b058c4077db104b73">Encendido</a> ()</td></tr>
+<tr class="memdesc:a1077f2250598707b058c4077db104b73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Se llama al apretar la tecla 1. Enciende el sistema.  <br /></td></tr>
+<tr class="memitem:af53dba556c3c1dda49f4aed4dec03c73" id="r_af53dba556c3c1dda49f4aed4dec03c73"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af53dba556c3c1dda49f4aed4dec03c73">Apagado</a> ()</td></tr>
+<tr class="memdesc:af53dba556c3c1dda49f4aed4dec03c73"><td class="mdescLeft">&#160;</td><td class="mdescRight">Se llama al apretar la tecla 2. Apaga el sistema.  <br /></td></tr>
+<tr class="memitem:a33cc99a5f431a4c678bc1d9e2c7892c4" id="r_a33cc99a5f431a4c678bc1d9e2c7892c4"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a33cc99a5f431a4c678bc1d9e2c7892c4">FuncTimerMedir</a> (void *param)</td></tr>
+<tr class="memdesc:a33cc99a5f431a4c678bc1d9e2c7892c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Función del timer [A] cada 3 s. Notifica a la tarea de medición.  <br /></td></tr>
+<tr class="memitem:a07204a80f26843e160aad10201ab0f84" id="r_a07204a80f26843e160aad10201ab0f84"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a07204a80f26843e160aad10201ab0f84">FuncTimerInformar</a> (void *param)</td></tr>
+<tr class="memdesc:a07204a80f26843e160aad10201ab0f84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Función del timer [B] cada 5 s. Notifica a la tarea que informa.  <br /></td></tr>
+<tr class="memitem:a6e44ddca3cc9fcca181799aa3cc72d01" id="r_a6e44ddca3cc9fcca181799aa3cc72d01"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a6e44ddca3cc9fcca181799aa3cc72d01">ApagarBombas</a> ()</td></tr>
+<tr class="memdesc:a6e44ddca3cc9fcca181799aa3cc72d01"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apaga las tres bombas.  <br /></td></tr>
+<tr class="memitem:aa11accd9530e2be3b34310efc82ac901" id="r_aa11accd9530e2be3b34310efc82ac901"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa11accd9530e2be3b34310efc82ac901">Medir_task</a> (void *pvParameter)</td></tr>
+<tr class="memdesc:aa11accd9530e2be3b34310efc82ac901"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea que lee humedad y pH y controla las bombas.  <br /></td></tr>
+<tr class="memitem:a1b373885295817a7a00833480fc9ee64" id="r_a1b373885295817a7a00833480fc9ee64"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1b373885295817a7a00833480fc9ee64">Informar_task</a> (void *pvParameter)</td></tr>
+<tr class="memdesc:a1b373885295817a7a00833480fc9ee64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea que envía por UART el pH, el estado de la humedad y las bombas encendidas.  <br /></td></tr>
+<tr class="memitem:a630544a7f0a2cc40d8a7fefab7e2fe70" id="r_a630544a7f0a2cc40d8a7fefab7e2fe70"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a630544a7f0a2cc40d8a7fefab7e2fe70">app_main</a> (void)</td></tr>
+<tr class="memdesc:a630544a7f0a2cc40d8a7fefab7e2fe70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Función principal: configura periféricos, crea tareas y arranca timers.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:a9d2defc76051664aa237611ff3b09658" id="r_a9d2defc76051664aa237611ff3b09658"><td class="memItemLeft">volatile bool&#160;</td><td class="memItemRight"><a class="el" href="#a9d2defc76051664aa237611ff3b09658">On</a> = false</td></tr>
+<tr class="memdesc:a9d2defc76051664aa237611ff3b09658"><td class="mdescLeft">&#160;</td><td class="mdescRight">true = sistema encendido (tecla 1), false = apagado (tecla 2).  <br /></td></tr>
+<tr class="memitem:a4e5be56b043507bb6d1d590c63bd8463" id="r_a4e5be56b043507bb6d1d590c63bd8463"><td class="memItemLeft">volatile bool&#160;</td><td class="memItemRight"><a class="el" href="#a4e5be56b043507bb6d1d590c63bd8463">falta_humedad</a> = false</td></tr>
+<tr class="memdesc:a4e5be56b043507bb6d1d590c63bd8463"><td class="mdescLeft">&#160;</td><td class="mdescRight">true si el sensor indica que falta humedad.  <br /></td></tr>
+<tr class="memitem:a52d5ee8937c6d410ed1a791c0a8c40a7" id="r_a52d5ee8937c6d410ed1a791c0a8c40a7"><td class="memItemLeft">volatile uint16_t&#160;</td><td class="memItemRight"><a class="el" href="#a52d5ee8937c6d410ed1a791c0a8c40a7">ph_x10</a> = 0</td></tr>
+<tr class="memdesc:a52d5ee8937c6d410ed1a791c0a8c40a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Último pH medido, multiplicado por 10 para que no haya floats (65 = pH 6,5).  <br /></td></tr>
+<tr class="memitem:ac775c51d06b43d7dcf5458c6864f9577" id="r_ac775c51d06b43d7dcf5458c6864f9577"><td class="memItemLeft">TaskHandle_t&#160;</td><td class="memItemRight"><a class="el" href="#ac775c51d06b43d7dcf5458c6864f9577">Medir_task_handle</a> = NULL</td></tr>
+<tr class="memdesc:ac775c51d06b43d7dcf5458c6864f9577"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handle de la tarea que mide y controla las bombas.  <br /></td></tr>
+<tr class="memitem:ac6d8aac1a81e3dc990e413e612ed9e3c" id="r_ac6d8aac1a81e3dc990e413e612ed9e3c"><td class="memItemLeft">TaskHandle_t&#160;</td><td class="memItemRight"><a class="el" href="#ac6d8aac1a81e3dc990e413e612ed9e3c">Informar_task_handle</a> = NULL</td></tr>
+<tr class="memdesc:ac6d8aac1a81e3dc990e413e612ed9e3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handle de la tarea que informa por UART.  <br /></td></tr>
+</table>
+<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Documentación de «define»</h2>
+<a id="a22e18170831ccbbd343a40678a271e4a" name="a22e18170831ccbbd343a40678a271e4a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22e18170831ccbbd343a40678a271e4a">&#9670;&#160;</a></span>CANAL_PH</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define CANAL_PH&#160;&#160;&#160;<a class="el" href="group___analog___i_o.html#gga4ebdf50515e5d73c58c24fd1491770dca703cf81b7a9530ba8650e0ee2f29d68e">CH1</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00063">63</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>.</p>
+
+</div>
+</div>
+<a id="aeffacb5c13deb6cacea50e94cee22608" name="aeffacb5c13deb6cacea50e94cee22608"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeffacb5c13deb6cacea50e94cee22608">&#9670;&#160;</a></span>GPIO_BOMBA_ACIDA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define GPIO_BOMBA_ACIDA&#160;&#160;&#160;<a class="el" href="group___g_i_o_p.html#ggaf65604147d0244c9b13cfdc865ad5393a32ff7e9a2f00d396ff2b2b62af571d7c">GPIO_21</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00061">61</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00139">ApagarBombas()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>.</p>
+
+</div>
+</div>
+<a id="a600dff47a21a71d2da1c0d7befbe4ea6" name="a600dff47a21a71d2da1c0d7befbe4ea6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a600dff47a21a71d2da1c0d7befbe4ea6">&#9670;&#160;</a></span>GPIO_BOMBA_AGUA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define GPIO_BOMBA_AGUA&#160;&#160;&#160;<a class="el" href="group___g_i_o_p.html#ggaf65604147d0244c9b13cfdc865ad5393a081be372da926e3ca6f612b267854e95">GPIO_20</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00060">60</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00139">ApagarBombas()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>.</p>
+
+</div>
+</div>
+<a id="a57bc98277c412505e66349c4afc1cdb6" name="a57bc98277c412505e66349c4afc1cdb6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57bc98277c412505e66349c4afc1cdb6">&#9670;&#160;</a></span>GPIO_BOMBA_BASICA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define GPIO_BOMBA_BASICA&#160;&#160;&#160;<a class="el" href="group___g_i_o_p.html#ggaf65604147d0244c9b13cfdc865ad5393aca7c5f2acf755d61b35d05ea921c79eb">GPIO_22</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00062">62</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00139">ApagarBombas()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>.</p>
+
+</div>
+</div>
+<a id="abd34bed438dbcf9639b3c2374e9564c1" name="abd34bed438dbcf9639b3c2374e9564c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd34bed438dbcf9639b3c2374e9564c1">&#9670;&#160;</a></span>GPIO_HUMEDAD</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define GPIO_HUMEDAD&#160;&#160;&#160;<a class="el" href="group___g_i_o_p.html#ggaf65604147d0244c9b13cfdc865ad5393aa2918c94bcf473e7ff31138b6333f847">GPIO_19</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00059">59</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>.</p>
+
+</div>
+</div>
+<a id="a2cfa3306a48253b4e075576b4dee09bb" name="a2cfa3306a48253b4e075576b4dee09bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2cfa3306a48253b4e075576b4dee09bb">&#9670;&#160;</a></span>PERIODO_INFORMAR</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PERIODO_INFORMAR&#160;&#160;&#160;5000000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00057">57</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="a5cf10d41cfee7ea378cacaa9ee3db07d" name="a5cf10d41cfee7ea378cacaa9ee3db07d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5cf10d41cfee7ea378cacaa9ee3db07d">&#9670;&#160;</a></span>PERIODO_MEDICION</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PERIODO_MEDICION&#160;&#160;&#160;3000000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00056">56</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="a3ba314d9bf3b2f59c54647c8ab49f5cc" name="a3ba314d9bf3b2f59c54647c8ab49f5cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ba314d9bf3b2f59c54647c8ab49f5cc">&#9670;&#160;</a></span>PH_ESCALA_X10</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PH_ESCALA_X10&#160;&#160;&#160;140</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00066">66</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>.</p>
+
+</div>
+</div>
+<a id="a730af9198838b1cf7b38ee4480e8efde" name="a730af9198838b1cf7b38ee4480e8efde"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a730af9198838b1cf7b38ee4480e8efde">&#9670;&#160;</a></span>PH_MAX_X10</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PH_MAX_X10&#160;&#160;&#160;67</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00069">69</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00199">Informar_task()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>.</p>
+
+</div>
+</div>
+<a id="a5e2ae8599ba0e0832cdf04dc4cdb8777" name="a5e2ae8599ba0e0832cdf04dc4cdb8777"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e2ae8599ba0e0832cdf04dc4cdb8777">&#9670;&#160;</a></span>PH_MIN_X10</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PH_MIN_X10&#160;&#160;&#160;60</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00068">68</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00199">Informar_task()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>.</p>
+
+</div>
+</div>
+<a id="a09465a3d6c155fa367d3fcc56b4b1fc8" name="a09465a3d6c155fa367d3fcc56b4b1fc8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09465a3d6c155fa367d3fcc56b4b1fc8">&#9670;&#160;</a></span>TENSION_PH_MAX_MV</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define TENSION_PH_MAX_MV&#160;&#160;&#160;3000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00067">67</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>.</p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
+<a id="af53dba556c3c1dda49f4aed4dec03c73" name="af53dba556c3c1dda49f4aed4dec03c73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af53dba556c3c1dda49f4aed4dec03c73">&#9670;&#160;</a></span>Apagado()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Apagado </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Se llama al apretar la tecla 2. Apaga el sistema. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00112">112</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00112">Apagado()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00075">On</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00112">Apagado()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="a6e44ddca3cc9fcca181799aa3cc72d01" name="a6e44ddca3cc9fcca181799aa3cc72d01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e44ddca3cc9fcca181799aa3cc72d01">&#9670;&#160;</a></span>ApagarBombas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ApagarBombas </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Apaga las tres bombas. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00139">139</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00139">ApagarBombas()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00061">GPIO_BOMBA_ACIDA</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00060">GPIO_BOMBA_AGUA</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00062">GPIO_BOMBA_BASICA</a> y <a class="el" href="gpio__mcu_8c_source.html#l00086">GPIOOff()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00139">ApagarBombas()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>.</p>
+
+</div>
+</div>
+<a id="a630544a7f0a2cc40d8a7fefab7e2fe70" name="a630544a7f0a2cc40d8a7fefab7e2fe70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a630544a7f0a2cc40d8a7fefab7e2fe70">&#9670;&#160;</a></span>app_main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void app_main </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Función principal: configura periféricos, crea tareas y arranca timers. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">233</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="analog__io__mcu_8h_source.html#l00038">ADC_SINGLE</a>, <a class="el" href="analog__io__mcu_8c_source.html#l00045">AnalogInputInit()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00112">Apagado()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00139">ApagarBombas()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00063">CANAL_PH</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00103">Encendido()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00130">FuncTimerInformar()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00121">FuncTimerMedir()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00061">GPIO_BOMBA_ACIDA</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00060">GPIO_BOMBA_AGUA</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00062">GPIO_BOMBA_BASICA</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00059">GPIO_HUMEDAD</a>, <a class="el" href="gpio__mcu_8h_source.html#l00043">GPIO_INPUT</a>, <a class="el" href="gpio__mcu_8h_source.html#l00044">GPIO_OUTPUT</a>, <a class="el" href="gpio__mcu_8c_source.html#l00067">GPIOInit()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00199">Informar_task()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00095">Informar_task_handle</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00090">Medir_task_handle</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00057">PERIODO_INFORMAR</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00056">PERIODO_MEDICION</a>, <a class="el" href="switch_8h_source.html#l00032">SWITCH_1</a>, <a class="el" href="switch_8h_source.html#l00033">SWITCH_2</a>, <a class="el" href="switch_8c_source.html#l00047">SwitchActivInt()</a>, <a class="el" href="switch_8c_source.html#l00029">SwitchesInit()</a>, <a class="el" href="timer__mcu_8h_source.html#l00040">timer_config_t::timer</a>, <a class="el" href="timer__mcu_8h_source.html#l00032">TIMER_A</a>, <a class="el" href="timer__mcu_8h_source.html#l00033">TIMER_B</a>, <a class="el" href="timer__mcu_8c_source.html#l00067">TimerInit()</a>, <a class="el" href="timer__mcu_8c_source.html#l00116">TimerStart()</a>, <a class="el" href="uart__mcu_8h_source.html#l00032">UART_PC</a> y <a class="el" href="uart__mcu_8c_source.html#l00107">UartInit()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="a1077f2250598707b058c4077db104b73" name="a1077f2250598707b058c4077db104b73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1077f2250598707b058c4077db104b73">&#9670;&#160;</a></span>Encendido()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Encendido </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Se llama al apretar la tecla 1. Enciende el sistema. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00103">103</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00103">Encendido()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00075">On</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00103">Encendido()</a>.</p>
+
+</div>
+</div>
+<a id="a07204a80f26843e160aad10201ab0f84" name="a07204a80f26843e160aad10201ab0f84"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a07204a80f26843e160aad10201ab0f84">&#9670;&#160;</a></span>FuncTimerInformar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FuncTimerInformar </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>param</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Función del timer [B] cada 5 s. Notifica a la tarea que informa. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00130">130</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00130">FuncTimerInformar()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00095">Informar_task_handle</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00130">FuncTimerInformar()</a>.</p>
+
+</div>
+</div>
+<a id="a33cc99a5f431a4c678bc1d9e2c7892c4" name="a33cc99a5f431a4c678bc1d9e2c7892c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33cc99a5f431a4c678bc1d9e2c7892c4">&#9670;&#160;</a></span>FuncTimerMedir()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FuncTimerMedir </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>param</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Función del timer [A] cada 3 s. Notifica a la tarea de medición. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00121">121</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00121">FuncTimerMedir()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00090">Medir_task_handle</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00121">FuncTimerMedir()</a>.</p>
+
+</div>
+</div>
+<a id="a1b373885295817a7a00833480fc9ee64" name="a1b373885295817a7a00833480fc9ee64"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b373885295817a7a00833480fc9ee64">&#9670;&#160;</a></span>Informar_task()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Informar_task </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>pvParameter</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tarea que envía por UART el pH, el estado de la humedad y las bombas encendidas. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00199">199</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00080">falta_humedad</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00199">Informar_task()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00075">On</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00069">PH_MAX_X10</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00068">PH_MIN_X10</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00085">ph_x10</a>, <a class="el" href="uart__mcu_8h_source.html#l00032">UART_PC</a> y <a class="el" href="uart__mcu_8c_source.html#l00193">UartSendString()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00199">Informar_task()</a>.</p>
+
+</div>
+</div>
+<a id="aa11accd9530e2be3b34310efc82ac901" name="aa11accd9530e2be3b34310efc82ac901"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa11accd9530e2be3b34310efc82ac901">&#9670;&#160;</a></span>Medir_task()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Medir_task </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>pvParameter</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tarea que lee humedad y pH y controla las bombas. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">150</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="analog__io__mcu_8c_source.html#l00130">AnalogInputReadSingle()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00139">ApagarBombas()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00063">CANAL_PH</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00080">falta_humedad</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00061">GPIO_BOMBA_ACIDA</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00060">GPIO_BOMBA_AGUA</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00062">GPIO_BOMBA_BASICA</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00059">GPIO_HUMEDAD</a>, <a class="el" href="gpio__mcu_8c_source.html#l00086">GPIOOff()</a>, <a class="el" href="gpio__mcu_8c_source.html#l00081">GPIOOn()</a>, <a class="el" href="gpio__mcu_8c_source.html#l00101">GPIORead()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00075">On</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00066">PH_ESCALA_X10</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00069">PH_MAX_X10</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00068">PH_MIN_X10</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00085">ph_x10</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00067">TENSION_PH_MAX_MV</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>.</p>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentación de variables</h2>
+<a id="a4e5be56b043507bb6d1d590c63bd8463" name="a4e5be56b043507bb6d1d590c63bd8463"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4e5be56b043507bb6d1d590c63bd8463">&#9670;&#160;</a></span>falta_humedad</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile bool falta_humedad = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>true si el sensor indica que falta humedad. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00080">80</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00199">Informar_task()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>.</p>
+
+</div>
+</div>
+<a id="ac6d8aac1a81e3dc990e413e612ed9e3c" name="ac6d8aac1a81e3dc990e413e612ed9e3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6d8aac1a81e3dc990e413e612ed9e3c">&#9670;&#160;</a></span>Informar_task_handle</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TaskHandle_t Informar_task_handle = NULL</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Handle de la tarea que informa por UART. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00095">95</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00130">FuncTimerInformar()</a>.</p>
+
+</div>
+</div>
+<a id="ac775c51d06b43d7dcf5458c6864f9577" name="ac775c51d06b43d7dcf5458c6864f9577"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac775c51d06b43d7dcf5458c6864f9577">&#9670;&#160;</a></span>Medir_task_handle</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TaskHandle_t Medir_task_handle = NULL</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Handle de la tarea que mide y controla las bombas. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00090">90</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00233">app_main()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00121">FuncTimerMedir()</a>.</p>
+
+</div>
+</div>
+<a id="a9d2defc76051664aa237611ff3b09658" name="a9d2defc76051664aa237611ff3b09658"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d2defc76051664aa237611ff3b09658">&#9670;&#160;</a></span>On</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile bool On = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>true = sistema encendido (tecla 1), false = apagado (tecla 2). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00075">75</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00112">Apagado()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00103">Encendido()</a>, <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00199">Informar_task()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>.</p>
+
+</div>
+</div>
+<a id="a52d5ee8937c6d410ed1a791c0a8c40a7" name="a52d5ee8937c6d410ed1a791c0a8c40a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52d5ee8937c6d410ed1a791c0a8c40a7">&#9670;&#160;</a></span>ph_x10</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile uint16_t ph_x10 = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Último pH medido, multiplicado por 10 para que no haya floats (65 = pH 6,5). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00085">85</a> del archivo <a class="el" href="_final___arotcharen__01__12_8c_source.html">Final_Arotcharen_01_12.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00199">Informar_task()</a> y <a class="el" href="_final___arotcharen__01__12_8c_source.html#l00150">Medir_task()</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d9edf6c004b4a7ff14fe9ae7a92214ee.html">firmware</a></li><li class="navelem"><a href="dir_429d80758da54da73083af4edd40d0b3.html">projects</a></li><li class="navelem"><a href="dir_d02a8d8b4c66c7d45efc483c601ecde0.html">Final_Arotcharen_01_12</a></li><li class="navelem"><a href="dir_1d36ed31be50dce41a04eab6e21b41d6.html">main</a></li><li class="navelem"><a href="_final___arotcharen__01__12_8c.html">Final_Arotcharen_01_12.c</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>
