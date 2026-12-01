@@ -1,3 +1,3 @@
-idf_component_register(SRCS "x_template.c"
+idf_component_register(SRCS "examenrecuperatorio.c"
                     INCLUDE_DIRS ""
                     REQUIRES drivers middleware)
