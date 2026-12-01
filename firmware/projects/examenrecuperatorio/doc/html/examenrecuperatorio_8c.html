@@ -1,0 +1,846 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.18.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Examen de Practica para final: Referencia del archivo D:/JP/programable/Arotcharen_1C_2025/firmware/projects/examenrecuperatorio/main/examenrecuperatorio.c</title>
+<link rel="icon" href="icon.ico" type="image/x-icon" />
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="codefolding.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectlogo"><img alt="Logo" src="fiuner.png"/></td>
+  <td id="projectalign">
+   <div id="projectname">Examen de Practica para final<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Realizo un examen viejo de recuperatorio de la cursada</div>
+  </td>
+    <td>        <div id="MSearchBox" class="MSearchBoxInactive">
+        <span class="left">
+          <span id="MSearchSelect" class="search-icon"><span class="search-icon-dropdown"></span></span>
+          <input type="text" id="MSearchField" value="" placeholder="Buscar" accesskey="S"/>
+          </span><span class="right">
+            <a id="MSearchClose" href="javascript:searchBox.CloseResultsWindow()"><div id="MSearchCloseImg" class="close-icon"></div></a>
+          </span>
+        </div>
+</td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.18.0 -->
+<script type="text/javascript">
+let searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded', codefold.init);
+</script>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+document.addEventListener('DOMContentLoaded',() => { initNavTree('examenrecuperatorio_8c.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Referencia del archivo examenrecuperatorio.c</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;stdio.h&gt;</code><br />
+<code>#include &lt;stdint.h&gt;</code><br />
+<code>#include &lt;stdbool.h&gt;</code><br />
+<code>#include &quot;freertos/FreeRTOS.h&quot;</code><br />
+<code>#include &quot;freertos/task.h&quot;</code><br />
+<code>#include &quot;<a class="el" href="switch_8h_source.html">switch.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="gpio__mcu_8h_source.html">gpio_mcu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="timer__mcu_8h_source.html">timer_mcu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="uart__mcu_8h_source.html">uart_mcu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="analog__io__mcu_8h_source.html">analog_io_mcu.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="hc__sr04_8h_source.html">hc_sr04.h</a>&quot;</code><br />
+</div>
+<p><a href="examenrecuperatorio_8c_source.html">Ir al código fuente de este archivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
+defines</h2></td></tr>
+<tr class="memitem:a06db3dda87d51fb6d072189a8a6dd5b2" id="r_a06db3dda87d51fb6d072189a8a6dd5b2"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a06db3dda87d51fb6d072189a8a6dd5b2">PERIODO_AGUA</a>&#160;&#160;&#160;2000000</td></tr>
+<tr class="memitem:a58218b37b555939cb529b7a5eeeb7cd3" id="r_a58218b37b555939cb529b7a5eeeb7cd3"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a58218b37b555939cb529b7a5eeeb7cd3">PERIODO_ALIMENTO</a>&#160;&#160;&#160;5000000</td></tr>
+<tr class="memitem:a2cfa3306a48253b4e075576b4dee09bb" id="r_a2cfa3306a48253b4e075576b4dee09bb"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a2cfa3306a48253b4e075576b4dee09bb">PERIODO_INFORMAR</a>&#160;&#160;&#160;10000000</td></tr>
+<tr class="memitem:a4998bb9b64ca824a5fe1df1c76ee3e58" id="r_a4998bb9b64ca824a5fe1df1c76ee3e58"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a4998bb9b64ca824a5fe1df1c76ee3e58">GPIO_VALVULA</a>&#160;&#160;&#160;<a class="el" href="group___g_i_o_p.html#ggaf65604147d0244c9b13cfdc865ad5393a081be372da926e3ca6f612b267854e95">GPIO_20</a></td></tr>
+<tr class="memitem:a7fb9edbade947fcb56db6e63907f36ac" id="r_a7fb9edbade947fcb56db6e63907f36ac"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a7fb9edbade947fcb56db6e63907f36ac">GPIO_ALIMENTADOR</a>&#160;&#160;&#160;<a class="el" href="group___g_i_o_p.html#ggaf65604147d0244c9b13cfdc865ad5393a32ff7e9a2f00d396ff2b2b62af571d7c">GPIO_21</a></td></tr>
+<tr class="memitem:a963631245815ddf4683167a2251fefd2" id="r_a963631245815ddf4683167a2251fefd2"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a963631245815ddf4683167a2251fefd2">NOMBRE_MASCOTA</a>&#160;&#160;&#160;&quot;Firulais&quot;</td></tr>
+<tr class="memitem:a9489be01b17f29aaa20ee01f230b7b2c" id="r_a9489be01b17f29aaa20ee01f230b7b2c"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a9489be01b17f29aaa20ee01f230b7b2c">ALTURA_SENSOR_CM</a>&#160;&#160;&#160;30</td></tr>
+<tr class="memitem:ab27d41e9ecef78b87fdbec96aa4f5e11" id="r_ab27d41e9ecef78b87fdbec96aa4f5e11"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ab27d41e9ecef78b87fdbec96aa4f5e11">AREA_BASE_CM2</a>&#160;&#160;&#160;314</td></tr>
+<tr class="memitem:a08edd90f3bdbda5bc3a6e52f93421242" id="r_a08edd90f3bdbda5bc3a6e52f93421242"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a08edd90f3bdbda5bc3a6e52f93421242">AGUA_MIN_ML</a>&#160;&#160;&#160;500</td></tr>
+<tr class="memitem:aaef888990ce9ad5ea0786a10ef0cf28a" id="r_aaef888990ce9ad5ea0786a10ef0cf28a"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aaef888990ce9ad5ea0786a10ef0cf28a">AGUA_MAX_ML</a>&#160;&#160;&#160;2500</td></tr>
+<tr class="memitem:af3a0e91783a62e5506c3fdebcedcec12" id="r_af3a0e91783a62e5506c3fdebcedcec12"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#af3a0e91783a62e5506c3fdebcedcec12">OFFSET_BALANZA_MV</a>&#160;&#160;&#160;500</td></tr>
+<tr class="memitem:aa230ceed099fc0b55efa6c719c5bc3cb" id="r_aa230ceed099fc0b55efa6c719c5bc3cb"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aa230ceed099fc0b55efa6c719c5bc3cb">RANGO_BALANZA_MV</a>&#160;&#160;&#160;2800</td></tr>
+<tr class="memitem:aa3a01c7ea717115cd45f336133f62a14" id="r_aa3a01c7ea717115cd45f336133f62a14"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#aa3a01c7ea717115cd45f336133f62a14">PESO_MAX_G</a>&#160;&#160;&#160;500</td></tr>
+<tr class="memitem:a52892d7c32aae86dbd9a32b859ebd2be" id="r_a52892d7c32aae86dbd9a32b859ebd2be"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a52892d7c32aae86dbd9a32b859ebd2be">ALIMENTO_MIN_G</a>&#160;&#160;&#160;25</td></tr>
+<tr class="memitem:ac923cd4a53bb9d63439043fe4ad713fa" id="r_ac923cd4a53bb9d63439043fe4ad713fa"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#ac923cd4a53bb9d63439043fe4ad713fa">ALIMENTO_MAX_G</a>&#160;&#160;&#160;250</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:a402fb9d712a4011771e1af51a2df168b" id="r_a402fb9d712a4011771e1af51a2df168b"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a402fb9d712a4011771e1af51a2df168b">TeclaAgua</a> ()</td></tr>
+<tr class="memdesc:a402fb9d712a4011771e1af51a2df168b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Se llama al apretar la tecla 1. Inicia o detiene el suministro de agua.  <br /></td></tr>
+<tr class="memitem:a454cc2a531db5619d55af8645977352c" id="r_a454cc2a531db5619d55af8645977352c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a454cc2a531db5619d55af8645977352c">TeclaAlimento</a> ()</td></tr>
+<tr class="memdesc:a454cc2a531db5619d55af8645977352c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Se llama al apretar la tecla 2. Inicia o detiene el suministro de alimento.  <br /></td></tr>
+<tr class="memitem:a741e928361d074761607ca93191b3f55" id="r_a741e928361d074761607ca93191b3f55"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a741e928361d074761607ca93191b3f55">LeerUart</a> (void *param)</td></tr>
+<tr class="memdesc:a741e928361d074761607ca93191b3f55"><td class="mdescLeft">&#160;</td><td class="mdescRight">Se llama al recibir un byte por UART. 'w' inicia o detiene el agua; 'f' inicia o detiene el alimento.  <br /></td></tr>
+<tr class="memitem:a69cd6a724081480e184e5de8e2524ed1" id="r_a69cd6a724081480e184e5de8e2524ed1"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a69cd6a724081480e184e5de8e2524ed1">FuncTimerAgua</a> (void *param)</td></tr>
+<tr class="memdesc:a69cd6a724081480e184e5de8e2524ed1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Función del timer A (cada 2 s). Notifica a la tarea del agua.  <br /></td></tr>
+<tr class="memitem:a68f158ce3cd868c8c947c27fc9dfc5aa" id="r_a68f158ce3cd868c8c947c27fc9dfc5aa"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a68f158ce3cd868c8c947c27fc9dfc5aa">FuncTimerAlimento</a> (void *param)</td></tr>
+<tr class="memdesc:a68f158ce3cd868c8c947c27fc9dfc5aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Función del timer B (cada 5 s). Notifica a la tarea del alimento.  <br /></td></tr>
+<tr class="memitem:a07204a80f26843e160aad10201ab0f84" id="r_a07204a80f26843e160aad10201ab0f84"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a07204a80f26843e160aad10201ab0f84">FuncTimerInformar</a> (void *param)</td></tr>
+<tr class="memdesc:a07204a80f26843e160aad10201ab0f84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Función del timer C (cada 10 s). Notifica a la tarea que informa.  <br /></td></tr>
+<tr class="memitem:afa54c9c7f28d10dd087778c2e1f01c7c" id="r_afa54c9c7f28d10dd087778c2e1f01c7c"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afa54c9c7f28d10dd087778c2e1f01c7c">Agua_task</a> (void *pvParameter)</td></tr>
+<tr class="memdesc:afa54c9c7f28d10dd087778c2e1f01c7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea que mide la distancia al agua, calcula el volumen y controla la electroválvula (abre por debajo de 500 ml, cierra en 2500 ml).  <br /></td></tr>
+<tr class="memitem:af34de2d9c9971e9ff98124093f50363d" id="r_af34de2d9c9971e9ff98124093f50363d"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#af34de2d9c9971e9ff98124093f50363d">Alimento_task</a> (void *pvParameter)</td></tr>
+<tr class="memdesc:af34de2d9c9971e9ff98124093f50363d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea que lee la balanza, calcula el peso y controla el mecanismo de alimento (activa por debajo de 25 g, detiene en 250 g).  <br /></td></tr>
+<tr class="memitem:a1b373885295817a7a00833480fc9ee64" id="r_a1b373885295817a7a00833480fc9ee64"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a1b373885295817a7a00833480fc9ee64">Informar_task</a> (void *pvParameter)</td></tr>
+<tr class="memdesc:a1b373885295817a7a00833480fc9ee64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea que envía por UART cuánto alimento y agua tiene la mascota.  <br /></td></tr>
+<tr class="memitem:a630544a7f0a2cc40d8a7fefab7e2fe70" id="r_a630544a7f0a2cc40d8a7fefab7e2fe70"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a630544a7f0a2cc40d8a7fefab7e2fe70">app_main</a> (void)</td></tr>
+<tr class="memdesc:a630544a7f0a2cc40d8a7fefab7e2fe70"><td class="mdescLeft">&#160;</td><td class="mdescRight">Función principal: configura e inicializa los periféricos, crea las tareas y arranca los timers.  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:ace9b47fd4d8ed8d9f29d06a23a4f98fb" id="r_ace9b47fd4d8ed8d9f29d06a23a4f98fb"><td class="memItemLeft">volatile bool&#160;</td><td class="memItemRight"><a class="el" href="#ace9b47fd4d8ed8d9f29d06a23a4f98fb">agua_on</a> = false</td></tr>
+<tr class="memdesc:ace9b47fd4d8ed8d9f29d06a23a4f98fb"><td class="mdescLeft">&#160;</td><td class="mdescRight">true = suministro de agua activo (tecla 1 o 'w').  <br /></td></tr>
+<tr class="memitem:a670fa5b4bc7ba8ddb7943dbe45654fba" id="r_a670fa5b4bc7ba8ddb7943dbe45654fba"><td class="memItemLeft">volatile bool&#160;</td><td class="memItemRight"><a class="el" href="#a670fa5b4bc7ba8ddb7943dbe45654fba">alimento_on</a> = false</td></tr>
+<tr class="memdesc:a670fa5b4bc7ba8ddb7943dbe45654fba"><td class="mdescLeft">&#160;</td><td class="mdescRight">true = suministro de alimento activo (tecla 2 o 'f').  <br /></td></tr>
+<tr class="memitem:aa1a9ffd27a079a5db963d2559b2f468f" id="r_aa1a9ffd27a079a5db963d2559b2f468f"><td class="memItemLeft">volatile uint16_t&#160;</td><td class="memItemRight"><a class="el" href="#aa1a9ffd27a079a5db963d2559b2f468f">volumen_agua</a> = 0</td></tr>
+<tr class="memdesc:aa1a9ffd27a079a5db963d2559b2f468f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Volumen de agua en el recipiente (ml).  <br /></td></tr>
+<tr class="memitem:abc49f7799c4fff58ce495a249a177e04" id="r_abc49f7799c4fff58ce495a249a177e04"><td class="memItemLeft">volatile uint16_t&#160;</td><td class="memItemRight"><a class="el" href="#abc49f7799c4fff58ce495a249a177e04">peso_alimento</a> = 0</td></tr>
+<tr class="memdesc:abc49f7799c4fff58ce495a249a177e04"><td class="mdescLeft">&#160;</td><td class="mdescRight">Peso del alimento en el recipiente (g).  <br /></td></tr>
+<tr class="memitem:a18d4854834c6b0e5599714eaa00dfcb6" id="r_a18d4854834c6b0e5599714eaa00dfcb6"><td class="memItemLeft">TaskHandle_t&#160;</td><td class="memItemRight"><a class="el" href="#a18d4854834c6b0e5599714eaa00dfcb6">Agua_task_handle</a> = NULL</td></tr>
+<tr class="memdesc:a18d4854834c6b0e5599714eaa00dfcb6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handle de la tarea que controla el agua.  <br /></td></tr>
+<tr class="memitem:abd51edfe6cf563bc36cea2021ecaaec0" id="r_abd51edfe6cf563bc36cea2021ecaaec0"><td class="memItemLeft">TaskHandle_t&#160;</td><td class="memItemRight"><a class="el" href="#abd51edfe6cf563bc36cea2021ecaaec0">Alimento_task_handle</a> = NULL</td></tr>
+<tr class="memdesc:abd51edfe6cf563bc36cea2021ecaaec0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handle de la tarea que controla el alimento.  <br /></td></tr>
+<tr class="memitem:ac6d8aac1a81e3dc990e413e612ed9e3c" id="r_ac6d8aac1a81e3dc990e413e612ed9e3c"><td class="memItemLeft">TaskHandle_t&#160;</td><td class="memItemRight"><a class="el" href="#ac6d8aac1a81e3dc990e413e612ed9e3c">Informar_task_handle</a> = NULL</td></tr>
+<tr class="memdesc:ac6d8aac1a81e3dc990e413e612ed9e3c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handle de la tarea que informa por UART.  <br /></td></tr>
+</table>
+<a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Documentación de «define»</h2>
+<a id="aaef888990ce9ad5ea0786a10ef0cf28a" name="aaef888990ce9ad5ea0786a10ef0cf28a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaef888990ce9ad5ea0786a10ef0cf28a">&#9670;&#160;</a></span>AGUA_MAX_ML</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define AGUA_MAX_ML&#160;&#160;&#160;2500</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00074">74</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00186">Agua_task()</a>.</p>
+
+</div>
+</div>
+<a id="a08edd90f3bdbda5bc3a6e52f93421242" name="a08edd90f3bdbda5bc3a6e52f93421242"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08edd90f3bdbda5bc3a6e52f93421242">&#9670;&#160;</a></span>AGUA_MIN_ML</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define AGUA_MIN_ML&#160;&#160;&#160;500</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00073">73</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00186">Agua_task()</a>.</p>
+
+</div>
+</div>
+<a id="ac923cd4a53bb9d63439043fe4ad713fa" name="ac923cd4a53bb9d63439043fe4ad713fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac923cd4a53bb9d63439043fe4ad713fa">&#9670;&#160;</a></span>ALIMENTO_MAX_G</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ALIMENTO_MAX_G&#160;&#160;&#160;250</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00080">80</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00222">Alimento_task()</a>.</p>
+
+</div>
+</div>
+<a id="a52892d7c32aae86dbd9a32b859ebd2be" name="a52892d7c32aae86dbd9a32b859ebd2be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52892d7c32aae86dbd9a32b859ebd2be">&#9670;&#160;</a></span>ALIMENTO_MIN_G</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ALIMENTO_MIN_G&#160;&#160;&#160;25</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00079">79</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00222">Alimento_task()</a>.</p>
+
+</div>
+</div>
+<a id="a9489be01b17f29aaa20ee01f230b7b2c" name="a9489be01b17f29aaa20ee01f230b7b2c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9489be01b17f29aaa20ee01f230b7b2c">&#9670;&#160;</a></span>ALTURA_SENSOR_CM</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ALTURA_SENSOR_CM&#160;&#160;&#160;30</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00071">71</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00186">Agua_task()</a>.</p>
+
+</div>
+</div>
+<a id="ab27d41e9ecef78b87fdbec96aa4f5e11" name="ab27d41e9ecef78b87fdbec96aa4f5e11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab27d41e9ecef78b87fdbec96aa4f5e11">&#9670;&#160;</a></span>AREA_BASE_CM2</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define AREA_BASE_CM2&#160;&#160;&#160;314</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00072">72</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00186">Agua_task()</a>.</p>
+
+</div>
+</div>
+<a id="a7fb9edbade947fcb56db6e63907f36ac" name="a7fb9edbade947fcb56db6e63907f36ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7fb9edbade947fcb56db6e63907f36ac">&#9670;&#160;</a></span>GPIO_ALIMENTADOR</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define GPIO_ALIMENTADOR&#160;&#160;&#160;<a class="el" href="group___g_i_o_p.html#ggaf65604147d0244c9b13cfdc865ad5393a32ff7e9a2f00d396ff2b2b62af571d7c">GPIO_21</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00067">67</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00222">Alimento_task()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="a4998bb9b64ca824a5fe1df1c76ee3e58" name="a4998bb9b64ca824a5fe1df1c76ee3e58"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4998bb9b64ca824a5fe1df1c76ee3e58">&#9670;&#160;</a></span>GPIO_VALVULA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define GPIO_VALVULA&#160;&#160;&#160;<a class="el" href="group___g_i_o_p.html#ggaf65604147d0244c9b13cfdc865ad5393a081be372da926e3ca6f612b267854e95">GPIO_20</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00066">66</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00186">Agua_task()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="a963631245815ddf4683167a2251fefd2" name="a963631245815ddf4683167a2251fefd2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a963631245815ddf4683167a2251fefd2">&#9670;&#160;</a></span>NOMBRE_MASCOTA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define NOMBRE_MASCOTA&#160;&#160;&#160;&quot;Firulais&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00069">69</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00256">Informar_task()</a>.</p>
+
+</div>
+</div>
+<a id="af3a0e91783a62e5506c3fdebcedcec12" name="af3a0e91783a62e5506c3fdebcedcec12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3a0e91783a62e5506c3fdebcedcec12">&#9670;&#160;</a></span>OFFSET_BALANZA_MV</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define OFFSET_BALANZA_MV&#160;&#160;&#160;500</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00076">76</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00222">Alimento_task()</a>.</p>
+
+</div>
+</div>
+<a id="a06db3dda87d51fb6d072189a8a6dd5b2" name="a06db3dda87d51fb6d072189a8a6dd5b2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a06db3dda87d51fb6d072189a8a6dd5b2">&#9670;&#160;</a></span>PERIODO_AGUA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PERIODO_AGUA&#160;&#160;&#160;2000000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00062">62</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="a58218b37b555939cb529b7a5eeeb7cd3" name="a58218b37b555939cb529b7a5eeeb7cd3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a58218b37b555939cb529b7a5eeeb7cd3">&#9670;&#160;</a></span>PERIODO_ALIMENTO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PERIODO_ALIMENTO&#160;&#160;&#160;5000000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00063">63</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="a2cfa3306a48253b4e075576b4dee09bb" name="a2cfa3306a48253b4e075576b4dee09bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2cfa3306a48253b4e075576b4dee09bb">&#9670;&#160;</a></span>PERIODO_INFORMAR</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PERIODO_INFORMAR&#160;&#160;&#160;10000000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00064">64</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="aa3a01c7ea717115cd45f336133f62a14" name="aa3a01c7ea717115cd45f336133f62a14"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa3a01c7ea717115cd45f336133f62a14">&#9670;&#160;</a></span>PESO_MAX_G</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define PESO_MAX_G&#160;&#160;&#160;500</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00078">78</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00222">Alimento_task()</a>.</p>
+
+</div>
+</div>
+<a id="aa230ceed099fc0b55efa6c719c5bc3cb" name="aa230ceed099fc0b55efa6c719c5bc3cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa230ceed099fc0b55efa6c719c5bc3cb">&#9670;&#160;</a></span>RANGO_BALANZA_MV</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define RANGO_BALANZA_MV&#160;&#160;&#160;2800</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00077">77</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00222">Alimento_task()</a>.</p>
+
+</div>
+</div>
+<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Documentación de funciones</h2>
+<a id="afa54c9c7f28d10dd087778c2e1f01c7c" name="afa54c9c7f28d10dd087778c2e1f01c7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa54c9c7f28d10dd087778c2e1f01c7c">&#9670;&#160;</a></span>Agua_task()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Agua_task </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>pvParameter</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tarea que mide la distancia al agua, calcula el volumen y controla la electroválvula (abre por debajo de 500 ml, cierra en 2500 ml). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00186">186</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenrecuperatorio_8c_source.html#l00074">AGUA_MAX_ML</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00073">AGUA_MIN_ML</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00086">agua_on</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00186">Agua_task()</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00071">ALTURA_SENSOR_CM</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00072">AREA_BASE_CM2</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00066">GPIO_VALVULA</a>, <a class="el" href="gpio__mcu_8c_source.html#l00086">GPIOOff()</a>, <a class="el" href="gpio__mcu_8c_source.html#l00081">GPIOOn()</a>, <a class="el" href="hc__sr04_8c_source.html#l00045">HcSr04ReadDistanceInCentimeters()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00096">volumen_agua</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00186">Agua_task()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="af34de2d9c9971e9ff98124093f50363d" name="af34de2d9c9971e9ff98124093f50363d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af34de2d9c9971e9ff98124093f50363d">&#9670;&#160;</a></span>Alimento_task()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Alimento_task </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>pvParameter</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tarea que lee la balanza, calcula el peso y controla el mecanismo de alimento (activa por debajo de 25 g, detiene en 250 g). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00222">222</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenrecuperatorio_8c_source.html#l00080">ALIMENTO_MAX_G</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00079">ALIMENTO_MIN_G</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00091">alimento_on</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00222">Alimento_task()</a>, <a class="el" href="analog__io__mcu_8c_source.html#l00130">AnalogInputReadSingle()</a>, <a class="el" href="analog__io__mcu_8h_source.html#l00032">CH1</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00067">GPIO_ALIMENTADOR</a>, <a class="el" href="gpio__mcu_8c_source.html#l00086">GPIOOff()</a>, <a class="el" href="gpio__mcu_8c_source.html#l00081">GPIOOn()</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00076">OFFSET_BALANZA_MV</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00101">peso_alimento</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00078">PESO_MAX_G</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00077">RANGO_BALANZA_MV</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00222">Alimento_task()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="a630544a7f0a2cc40d8a7fefab7e2fe70" name="a630544a7f0a2cc40d8a7fefab7e2fe70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a630544a7f0a2cc40d8a7fefab7e2fe70">&#9670;&#160;</a></span>app_main()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void app_main </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Función principal: configura e inicializa los periféricos, crea las tareas y arranca los timers. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00277">277</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="analog__io__mcu_8h_source.html#l00038">ADC_SINGLE</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00186">Agua_task()</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00106">Agua_task_handle</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00222">Alimento_task()</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00111">Alimento_task_handle</a>, <a class="el" href="analog__io__mcu_8c_source.html#l00045">AnalogInputInit()</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a>, <a class="el" href="analog__io__mcu_8h_source.html#l00032">CH1</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00158">FuncTimerAgua()</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00167">FuncTimerAlimento()</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00176">FuncTimerInformar()</a>, <a class="el" href="gpio__mcu_8h_source.html#l00054">GPIO_2</a>, <a class="el" href="gpio__mcu_8h_source.html#l00055">GPIO_3</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00067">GPIO_ALIMENTADOR</a>, <a class="el" href="gpio__mcu_8h_source.html#l00044">GPIO_OUTPUT</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00066">GPIO_VALVULA</a>, <a class="el" href="gpio__mcu_8c_source.html#l00067">GPIOInit()</a>, <a class="el" href="gpio__mcu_8c_source.html#l00086">GPIOOff()</a>, <a class="el" href="hc__sr04_8c_source.html#l00034">HcSr04Init()</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00256">Informar_task()</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00116">Informar_task_handle</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00143">LeerUart()</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00062">PERIODO_AGUA</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00063">PERIODO_ALIMENTO</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00064">PERIODO_INFORMAR</a>, <a class="el" href="switch_8h_source.html#l00032">SWITCH_1</a>, <a class="el" href="switch_8h_source.html#l00033">SWITCH_2</a>, <a class="el" href="switch_8c_source.html#l00047">SwitchActivInt()</a>, <a class="el" href="switch_8c_source.html#l00029">SwitchesInit()</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00124">TeclaAgua()</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00133">TeclaAlimento()</a>, <a class="el" href="timer__mcu_8h_source.html#l00040">timer_config_t::timer</a>, <a class="el" href="timer__mcu_8h_source.html#l00032">TIMER_A</a>, <a class="el" href="timer__mcu_8h_source.html#l00033">TIMER_B</a>, <a class="el" href="timer__mcu_8h_source.html#l00034">TIMER_C</a>, <a class="el" href="timer__mcu_8c_source.html#l00067">TimerInit()</a>, <a class="el" href="timer__mcu_8c_source.html#l00116">TimerStart()</a>, <a class="el" href="uart__mcu_8h_source.html#l00032">UART_PC</a> y <a class="el" href="uart__mcu_8c_source.html#l00107">UartInit()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a>.</p>
+
+</div>
+</div>
+<a id="a69cd6a724081480e184e5de8e2524ed1" name="a69cd6a724081480e184e5de8e2524ed1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a69cd6a724081480e184e5de8e2524ed1">&#9670;&#160;</a></span>FuncTimerAgua()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FuncTimerAgua </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>param</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Función del timer A (cada 2 s). Notifica a la tarea del agua. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00158">158</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenrecuperatorio_8c_source.html#l00106">Agua_task_handle</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00158">FuncTimerAgua()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00158">FuncTimerAgua()</a>.</p>
+
+</div>
+</div>
+<a id="a68f158ce3cd868c8c947c27fc9dfc5aa" name="a68f158ce3cd868c8c947c27fc9dfc5aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a68f158ce3cd868c8c947c27fc9dfc5aa">&#9670;&#160;</a></span>FuncTimerAlimento()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FuncTimerAlimento </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>param</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Función del timer B (cada 5 s). Notifica a la tarea del alimento. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00167">167</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenrecuperatorio_8c_source.html#l00111">Alimento_task_handle</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00167">FuncTimerAlimento()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00167">FuncTimerAlimento()</a>.</p>
+
+</div>
+</div>
+<a id="a07204a80f26843e160aad10201ab0f84" name="a07204a80f26843e160aad10201ab0f84"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a07204a80f26843e160aad10201ab0f84">&#9670;&#160;</a></span>FuncTimerInformar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void FuncTimerInformar </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>param</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Función del timer C (cada 10 s). Notifica a la tarea que informa. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00176">176</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenrecuperatorio_8c_source.html#l00176">FuncTimerInformar()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00116">Informar_task_handle</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00176">FuncTimerInformar()</a>.</p>
+
+</div>
+</div>
+<a id="a1b373885295817a7a00833480fc9ee64" name="a1b373885295817a7a00833480fc9ee64"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b373885295817a7a00833480fc9ee64">&#9670;&#160;</a></span>Informar_task()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Informar_task </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>pvParameter</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tarea que envía por UART cuánto alimento y agua tiene la mascota. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00256">256</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenrecuperatorio_8c_source.html#l00256">Informar_task()</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00069">NOMBRE_MASCOTA</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00101">peso_alimento</a>, <a class="el" href="uart__mcu_8h_source.html#l00032">UART_PC</a>, <a class="el" href="uart__mcu_8c_source.html#l00193">UartSendString()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00096">volumen_agua</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00256">Informar_task()</a>.</p>
+
+</div>
+</div>
+<a id="a741e928361d074761607ca93191b3f55" name="a741e928361d074761607ca93191b3f55"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a741e928361d074761607ca93191b3f55">&#9670;&#160;</a></span>LeerUart()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void LeerUart </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>param</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Se llama al recibir un byte por UART. 'w' inicia o detiene el agua; 'f' inicia o detiene el alimento. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00143">143</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenrecuperatorio_8c_source.html#l00086">agua_on</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00091">alimento_on</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00143">LeerUart()</a>, <a class="el" href="uart__mcu_8h_source.html#l00032">UART_PC</a> y <a class="el" href="uart__mcu_8c_source.html#l00142">UartReadByte()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00143">LeerUart()</a>.</p>
+
+</div>
+</div>
+<a id="a402fb9d712a4011771e1af51a2df168b" name="a402fb9d712a4011771e1af51a2df168b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a402fb9d712a4011771e1af51a2df168b">&#9670;&#160;</a></span>TeclaAgua()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TeclaAgua </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Se llama al apretar la tecla 1. Inicia o detiene el suministro de agua. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00124">124</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenrecuperatorio_8c_source.html#l00086">agua_on</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00124">TeclaAgua()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00124">TeclaAgua()</a>.</p>
+
+</div>
+</div>
+<a id="a454cc2a531db5619d55af8645977352c" name="a454cc2a531db5619d55af8645977352c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a454cc2a531db5619d55af8645977352c">&#9670;&#160;</a></span>TeclaAlimento()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void TeclaAlimento </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Se llama al apretar la tecla 2. Inicia o detiene el suministro de alimento. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00133">133</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Hace referencia a <a class="el" href="examenrecuperatorio_8c_source.html#l00091">alimento_on</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00133">TeclaAlimento()</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00133">TeclaAlimento()</a>.</p>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Documentación de variables</h2>
+<a id="ace9b47fd4d8ed8d9f29d06a23a4f98fb" name="ace9b47fd4d8ed8d9f29d06a23a4f98fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace9b47fd4d8ed8d9f29d06a23a4f98fb">&#9670;&#160;</a></span>agua_on</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile bool agua_on = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>true = suministro de agua activo (tecla 1 o 'w'). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00086">86</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00186">Agua_task()</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00143">LeerUart()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00124">TeclaAgua()</a>.</p>
+
+</div>
+</div>
+<a id="a18d4854834c6b0e5599714eaa00dfcb6" name="a18d4854834c6b0e5599714eaa00dfcb6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18d4854834c6b0e5599714eaa00dfcb6">&#9670;&#160;</a></span>Agua_task_handle</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TaskHandle_t Agua_task_handle = NULL</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Handle de la tarea que controla el agua. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00106">106</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00158">FuncTimerAgua()</a>.</p>
+
+</div>
+</div>
+<a id="a670fa5b4bc7ba8ddb7943dbe45654fba" name="a670fa5b4bc7ba8ddb7943dbe45654fba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a670fa5b4bc7ba8ddb7943dbe45654fba">&#9670;&#160;</a></span>alimento_on</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile bool alimento_on = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>true = suministro de alimento activo (tecla 2 o 'f'). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00091">91</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00222">Alimento_task()</a>, <a class="el" href="examenrecuperatorio_8c_source.html#l00143">LeerUart()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00133">TeclaAlimento()</a>.</p>
+
+</div>
+</div>
+<a id="abd51edfe6cf563bc36cea2021ecaaec0" name="abd51edfe6cf563bc36cea2021ecaaec0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd51edfe6cf563bc36cea2021ecaaec0">&#9670;&#160;</a></span>Alimento_task_handle</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TaskHandle_t Alimento_task_handle = NULL</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Handle de la tarea que controla el alimento. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00111">111</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00167">FuncTimerAlimento()</a>.</p>
+
+</div>
+</div>
+<a id="ac6d8aac1a81e3dc990e413e612ed9e3c" name="ac6d8aac1a81e3dc990e413e612ed9e3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6d8aac1a81e3dc990e413e612ed9e3c">&#9670;&#160;</a></span>Informar_task_handle</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">TaskHandle_t Informar_task_handle = NULL</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Handle de la tarea que informa por UART. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00116">116</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00277">app_main()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00176">FuncTimerInformar()</a>.</p>
+
+</div>
+</div>
+<a id="abc49f7799c4fff58ce495a249a177e04" name="abc49f7799c4fff58ce495a249a177e04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc49f7799c4fff58ce495a249a177e04">&#9670;&#160;</a></span>peso_alimento</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile uint16_t peso_alimento = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Peso del alimento en el recipiente (g). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00101">101</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00222">Alimento_task()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00256">Informar_task()</a>.</p>
+
+</div>
+</div>
+<a id="aa1a9ffd27a079a5db963d2559b2f468f" name="aa1a9ffd27a079a5db963d2559b2f468f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1a9ffd27a079a5db963d2559b2f468f">&#9670;&#160;</a></span>volumen_agua</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">volatile uint16_t volumen_agua = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Volumen de agua en el recipiente (ml). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="examenrecuperatorio_8c_source.html#l00096">96</a> del archivo <a class="el" href="examenrecuperatorio_8c_source.html">examenrecuperatorio.c</a>.</p>
+
+<p class="reference">Referenciado por <a class="el" href="examenrecuperatorio_8c_source.html#l00186">Agua_task()</a> y <a class="el" href="examenrecuperatorio_8c_source.html#l00256">Informar_task()</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d9edf6c004b4a7ff14fe9ae7a92214ee.html">firmware</a></li><li class="navelem"><a href="dir_429d80758da54da73083af4edd40d0b3.html">projects</a></li><li class="navelem"><a href="dir_6759bb73fd290baccbd735143cabeb20.html">examenrecuperatorio</a></li><li class="navelem"><a href="dir_70c474230a6276cc6c31ddead4206b2e.html">main</a></li><li class="navelem"><a href="examenrecuperatorio_8c.html">examenrecuperatorio.c</a></li>
+    <li class="footer">Generado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.18.0 </li>
+  </ul>
+</div>
+</body>
+</html>
