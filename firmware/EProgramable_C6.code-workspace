@@ -68,6 +68,12 @@
         },
         {
             "path": "projects/ejercicioriego"
+        },
+        {
+            "path": "projects/ejerciciocamion"
+        },
+        {
+            "path": "projects/ejerciciobici"
         }
     ],
     "settings": {
